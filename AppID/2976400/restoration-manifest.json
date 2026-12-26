@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "2976400",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Savedata.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Fork_Road\\Saved\\SaveGames\\Savedata.sav",
+      "repoPath": "AppID/2976400/save/native-appdata-local/Saved/SaveGames/Savedata.sav",
+      "size": 1705,
+      "sha256": "5A49985FD7DD74AA3D91837398A944C7288E421A85FF1837357E7D19A84D5DB3"
+    }
+  ],
+  "repositoryFolder": "AppID/2976400"
+}
