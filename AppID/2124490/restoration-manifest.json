@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "appId": "2124490",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\InputRebinding.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames\\76561197960271872\\InputRebinding.sav",
+      "repoPath": "AppID/2124490/save/native-appdata-local/Saved/SaveGames/76561197960271872/InputRebinding.sav",
+      "size": 1439,
+      "sha256": "410D4A8B7937D2C03DAB74183A4C3DAFB4243DF9C7A7A91E1B2A53D10FCC90C9"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\PersistentData.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames\\76561197960271872\\PersistentData.sav",
+      "repoPath": "AppID/2124490/save/native-appdata-local/Saved/SaveGames/76561197960271872/PersistentData.sav",
+      "size": 1982,
+      "sha256": "E718BD97D2A792463A450A6E82A3C1A2183FDAC2E0DE9D791E0A017FD2B1B952"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\PlayerProfile.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames\\76561197960271872\\PlayerProfile.sav",
+      "repoPath": "AppID/2124490/save/native-appdata-local/Saved/SaveGames/76561197960271872/PlayerProfile.sav",
+      "size": 4007,
+      "sha256": "71145653220989DBFA6DB4CA6B6DA0EA8F646019AFB702366A27F046638D3E03"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\SaveGameData_0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames\\76561197960271872\\SaveGameData_0.sav",
+      "repoPath": "AppID/2124490/save/native-appdata-local/Saved/SaveGames/76561197960271872/SaveGameData_0.sav",
+      "size": 547982,
+      "sha256": "5F4789CC21A3C2F1474EA1EF87E3484EC32F222D75770E570F6D056983F99640"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\SaveGameData_1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames\\76561197960271872\\SaveGameData_1.sav",
+      "repoPath": "AppID/2124490/save/native-appdata-local/Saved/SaveGames/76561197960271872/SaveGameData_1.sav",
+      "size": 545921,
+      "sha256": "DEC5502F0B2228483260CFE730B2472AFC2C3B483F120FE2BC3B93BA3AEB1501"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\SaveGameData_2.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames\\76561197960271872\\SaveGameData_2.sav",
+      "repoPath": "AppID/2124490/save/native-appdata-local/Saved/SaveGames/76561197960271872/SaveGameData_2.sav",
+      "size": 546368,
+      "sha256": "E28B8BF434443929C5D0F77FFD402E107BB9E6EDE1F906D068927BA52A03F556"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\SaveGameData_3.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames\\76561197960271872\\SaveGameData_3.sav",
+      "repoPath": "AppID/2124490/save/native-appdata-local/Saved/SaveGames/76561197960271872/SaveGameData_3.sav",
+      "size": 149007,
+      "sha256": "5C67839FF5F1DA1695D18CD61AD87325F078FAE95993D9FEDF6EB9282271C181"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\SaveGameData_4.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames\\76561197960271872\\SaveGameData_4.sav",
+      "repoPath": "AppID/2124490/save/native-appdata-local/Saved/SaveGames/76561197960271872/SaveGameData_4.sav",
+      "size": 197952,
+      "sha256": "DDEED243407FE94F49C6BA3A8C72DD1CB41ACAFEFF0C6A7584684B6DA044BEA5"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\SaveGameData_5.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames\\76561197960271872\\SaveGameData_5.sav",
+      "repoPath": "AppID/2124490/save/native-appdata-local/Saved/SaveGames/76561197960271872/SaveGameData_5.sav",
+      "size": 523439,
+      "sha256": "7549D0B9AF5C722F4DD6719E996CD55EF0FE2A35C517350CD1EC7FC58F360F0D"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\SaveGameData_6.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames\\76561197960271872\\SaveGameData_6.sav",
+      "repoPath": "AppID/2124490/save/native-appdata-local/Saved/SaveGames/76561197960271872/SaveGameData_6.sav",
+      "size": 520712,
+      "sha256": "7C199E54CF61A7BED5D43FAB8D5AD0B19ACA3D5DE14948BE8027EED63B14BDB7"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\SaveGameData_7.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames\\76561197960271872\\SaveGameData_7.sav",
+      "repoPath": "AppID/2124490/save/native-appdata-local/Saved/SaveGames/76561197960271872/SaveGameData_7.sav",
+      "size": 472156,
+      "sha256": "55D2AF22AAA4E3F0C96B001C007D3C7E02555470ACA6974584C9853484D1483D"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\UcaSave.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames\\76561197960271872\\UcaSave.sav",
+      "repoPath": "AppID/2124490/save/native-appdata-local/Saved/SaveGames/76561197960271872/UcaSave.sav",
+      "size": 3657,
+      "sha256": "987297F57457D4B2BCC5EA80B39EEBEC7B05EFCF736365BDF90E814DCEA45238"
+    }
+  ],
+  "repositoryFolder": "AppID/2124490"
+}
