@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-aquietplace",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\ACH_AchievementsData.sav",
+      "sourcePath": "%LOCALAPPDATA%\\AQuietPlace\\Saved\\SaveGames\\ACH_AchievementsData.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/AQuietPlace/save/Saved/SaveGames/ACH_AchievementsData.sav",
+      "size": 1678,
+      "sha256": "1A696E655F8F11A1A5842B4BA42E5455FF399E8300982959959D137A0AD7FE9F"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\ACH_AchievementsDataTrackerData.sav",
+      "sourcePath": "%LOCALAPPDATA%\\AQuietPlace\\Saved\\SaveGames\\ACH_AchievementsDataTrackerData.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/AQuietPlace/save/Saved/SaveGames/ACH_AchievementsDataTrackerData.sav",
+      "size": 5019,
+      "sha256": "563DE99417ADE6440C3F6289EC89F0C5D152DC48901084FE67887152AC34FA9B"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\AQP_Savegame.sav",
+      "sourcePath": "%LOCALAPPDATA%\\AQuietPlace\\Saved\\SaveGames\\AQP_Savegame.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/AQuietPlace/save/Saved/SaveGames/AQP_Savegame.sav",
+      "size": 37774,
+      "sha256": "B60B05CBAEB17FC7E7A44C0C0BF492B3F61A4854F123300B3AF4279E327B6D66"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/AQuietPlace"
+}
