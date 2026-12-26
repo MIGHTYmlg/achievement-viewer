@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-projectzeppelin",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveGameSlot_0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\ProjectZeppelin\\Saved\\SaveGames\\SaveGameSlot_0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/ProjectZeppelin/save/Saved/SaveGames/SaveGameSlot_0.sav",
+      "size": 2771557,
+      "sha256": "72964B2CB939FD38DF93AE05B0F9CFED250A96189F1B5866A32E376C077540CB"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveGameSlot_0_24.sav",
+      "sourcePath": "%LOCALAPPDATA%\\ProjectZeppelin\\Saved\\SaveGames\\SaveGameSlot_0_24.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/ProjectZeppelin/save/Saved/SaveGames/SaveGameSlot_0_24.sav",
+      "size": 2771557,
+      "sha256": "CD434AB4D538A437311C062DBDF3B577CF21EBFBD39119921D28A9BB6EE7AD93"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveGameSlot_0_25.sav",
+      "sourcePath": "%LOCALAPPDATA%\\ProjectZeppelin\\Saved\\SaveGames\\SaveGameSlot_0_25.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/ProjectZeppelin/save/Saved/SaveGames/SaveGameSlot_0_25.sav",
+      "size": 2771557,
+      "sha256": "7A9553765BD330516038606D6698D19F190904CED35EF080B3F60735E720F475"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveGameSlot_0_26.sav",
+      "sourcePath": "%LOCALAPPDATA%\\ProjectZeppelin\\Saved\\SaveGames\\SaveGameSlot_0_26.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/ProjectZeppelin/save/Saved/SaveGames/SaveGameSlot_0_26.sav",
+      "size": 2747965,
+      "sha256": "6603C3D0DFDABC37B9DD1C2BCCBEA258C18B6DB116E6434309B610694EB534ED"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveGameSlot_0_27.sav",
+      "sourcePath": "%LOCALAPPDATA%\\ProjectZeppelin\\Saved\\SaveGames\\SaveGameSlot_0_27.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/ProjectZeppelin/save/Saved/SaveGames/SaveGameSlot_0_27.sav",
+      "size": 2607067,
+      "sha256": "2EDC5880E7FC4E2E2F9FB85C74D9ABB492189294BCD7270904ADEFDB450E4F1A"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/ProjectZeppelin"
+}
