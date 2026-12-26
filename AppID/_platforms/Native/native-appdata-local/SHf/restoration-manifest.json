@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-shf",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\SaveSlot1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SHf\\Saved\\SaveGames\\76561197960271872\\SaveSlot1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/SHf/save/Saved/SaveGames/76561197960271872/SaveSlot1.sav",
+      "size": 157354,
+      "sha256": "972571401A4B645D1F67BE0A2B2014A9A2476A1D47147FC9EC261F1727EFAC36"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\SaveSlot100.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SHf\\Saved\\SaveGames\\76561197960271872\\SaveSlot100.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/SHf/save/Saved/SaveGames/76561197960271872/SaveSlot100.sav",
+      "size": 6758639,
+      "sha256": "2BAF939E19967F2A0518F8E68C90AFB66AFE796298842681C6641C6ACCB8E55D"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\SaveSlot101.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SHf\\Saved\\SaveGames\\76561197960271872\\SaveSlot101.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/SHf/save/Saved/SaveGames/76561197960271872/SaveSlot101.sav",
+      "size": 6880531,
+      "sha256": "FE6A71ABB74B1AB3516FA18C1B6FE69AD40533AFECAAD4F976E500758518ABAC"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\SaveSlot102.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SHf\\Saved\\SaveGames\\76561197960271872\\SaveSlot102.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/SHf/save/Saved/SaveGames/76561197960271872/SaveSlot102.sav",
+      "size": 6895413,
+      "sha256": "64BF940AF1B77163C1E5F9E89DB30B7BC7DF8B5191FB31245613996C253885C3"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\SaveSlotSystem.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SHf\\Saved\\SaveGames\\76561197960271872\\SaveSlotSystem.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/SHf/save/Saved/SaveGames/76561197960271872/SaveSlotSystem.sav",
+      "size": 5214,
+      "sha256": "01FDBE9BDB34A722CBF7D81C26525BA53BC9B3FF0D8E28808A06D02434CABCD1"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/SHf"
+}
