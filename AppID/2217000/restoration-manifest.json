@@ -4,6 +4,55 @@
   "achievementFormat": "json",
   "achievementSourcePath": "%LOCALAPPDATA%\\AchievementSync\\metadata\\2217000\\achievements.json",
   "achievementSourceName": "achievements.json",
-  "saves": [],
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Rivals2_EmoteSaveSlot.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Rivals2\\Saved\\SaveGames\\Rivals2_EmoteSaveSlot.sav",
+      "repoPath": "AppID/2217000/save/native-appdata-local/Saved/SaveGames/Rivals2_EmoteSaveSlot.sav",
+      "size": 2352,
+      "sha256": "2EFD87C154C452EB9D5831620CE8B8AC41E531BB918260549F157E5632BB3287"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Rivals2_PlayerTagSaveSlot.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Rivals2\\Saved\\SaveGames\\Rivals2_PlayerTagSaveSlot.sav",
+      "repoPath": "AppID/2217000/save/native-appdata-local/Saved/SaveGames/Rivals2_PlayerTagSaveSlot.sav",
+      "size": 2548843,
+      "sha256": "864087B354C40793D399187F4AC88FB82780D0EF7BCBD7FE83AB49ADEB0B4BE7"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Rivals2_PlayerTagSaveSlot_BACKUP.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Rivals2\\Saved\\SaveGames\\Rivals2_PlayerTagSaveSlot_BACKUP.sav",
+      "repoPath": "AppID/2217000/save/native-appdata-local/Saved/SaveGames/Rivals2_PlayerTagSaveSlot_BACKUP.sav",
+      "size": 1594,
+      "sha256": "6A9C8C013EB0DC671E4F1FBD04B1CB6954E9E13071603704D9799EFAF42F3280"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Rivals2_SaveSlot_V1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Rivals2\\Saved\\SaveGames\\Rivals2_SaveSlot_V1.sav",
+      "repoPath": "AppID/2217000/save/native-appdata-local/Saved/SaveGames/Rivals2_SaveSlot_V1.sav",
+      "size": 2482,
+      "sha256": "FB9B50D0A2D3377705C9E68B517A788F7998EE2142E2ABC183EB678BF7432F02"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Rivals2_StatsSaveSlot.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Rivals2\\Saved\\SaveGames\\Rivals2_StatsSaveSlot.sav",
+      "repoPath": "AppID/2217000/save/native-appdata-local/Saved/SaveGames/Rivals2_StatsSaveSlot.sav",
+      "size": 40269,
+      "sha256": "BB82821E32A4DB9F920EEE995FAA6E55FA7D8FB7CD9B1ED802A3AE27DAA42963"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Training.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Rivals2\\Saved\\SaveGames\\Training.sav",
+      "repoPath": "AppID/2217000/save/native-appdata-local/Saved/SaveGames/Training.sav",
+      "size": 1593,
+      "sha256": "2C7EF8367D0D60F31048CBAB497E75D7AF298F77FEAB10B942F6088EAA2AE37D"
+    }
+  ],
   "repositoryFolder": "AppID/2217000"
 }
