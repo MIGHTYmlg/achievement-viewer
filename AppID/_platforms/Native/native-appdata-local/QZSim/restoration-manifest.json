@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-qzsim",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\GlobalPersistentStats",
+      "sourcePath": "%LOCALAPPDATA%\\QZSim\\Saved\\SaveGames\\76561197960271872\\GlobalPersistentStats",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/QZSim/save/Saved/SaveGames/76561197960271872/GlobalPersistentStats",
+      "size": 2548,
+      "sha256": "A5B030A644A9C94BF22F4388A3D62389183E4B617B3002A7B7C77FCF62EA159B"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Save0",
+      "sourcePath": "%LOCALAPPDATA%\\QZSim\\Saved\\SaveGames\\76561197960271872\\Save0",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/QZSim/save/Saved/SaveGames/76561197960271872/Save0",
+      "size": 1159972,
+      "sha256": "B55DB5BF0A8B5FC0B36F86836CBF0A5D90B967ABFF8D7C73B5A159DB64B862BF"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/QZSim"
+}
