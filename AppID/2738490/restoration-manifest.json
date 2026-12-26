@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "appId": "2738490",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "Steam appmanifest",
+      "relativePath": "icudtl.dat",
+      "sourcePath": "%ProgramFiles(x86)%\\Steam\\steamapps\\common\\Sol Cesto\\icudtl.dat",
+      "repoPath": "AppID/2738490/save/icudtl.dat",
+      "size": 10717680,
+      "sha256": "7BF96C193BEFBF23514401F8F6568076450ADE52DD1595B85E4DFCF3DE5F6FB9"
+    },
+    {
+      "rootKey": "Steam appmanifest",
+      "relativePath": "v8_context_snapshot.bin",
+      "sourcePath": "%ProgramFiles(x86)%\\Steam\\steamapps\\common\\Sol Cesto\\v8_context_snapshot.bin",
+      "repoPath": "AppID/2738490/save/v8_context_snapshot.bin",
+      "size": 688693,
+      "sha256": "5E688532974BAEA93E49DB6811120DD7061A8401B34815669906AA87475C1FEC"
+    }
+  ],
+  "repositoryFolder": "AppID/2738490"
+}
