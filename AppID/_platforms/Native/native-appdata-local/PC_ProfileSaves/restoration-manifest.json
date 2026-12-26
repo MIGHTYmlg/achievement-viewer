@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-pcprofilesaves",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "76561198207674664\\slot0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Strange Brigade\\PC_ProfileSaves\\76561198207674664\\slot0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/PC_ProfileSaves/save/76561198207674664/slot0.sav",
+      "size": 2097152,
+      "sha256": "422D4F19D5B54C4743175EC9572BDA35D9C1172EE212B824AE46F4CFD0AFAB46"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/PC_ProfileSaves"
+}
