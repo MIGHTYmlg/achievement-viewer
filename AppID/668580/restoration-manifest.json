@@ -4,6 +4,95 @@
   "achievementFormat": "json",
   "achievementSourcePath": "%LOCALAPPDATA%\\AchievementSync\\metadata\\668580\\achievements.json",
   "achievementSourceName": "achievements.json",
-  "saves": [],
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\AtomicHeart\\Saved\\SaveGames\\0.sav",
+      "repoPath": "AppID/668580/save/native-appdata-local/Saved/SaveGames/0.sav",
+      "size": 131979,
+      "sha256": "8EEB4FEEA9B60C123CA9362F3FA7DC93A1F384A8546A97B5A7D0CD2277093A21"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\AtomicHeart\\Saved\\SaveGames\\1.sav",
+      "repoPath": "AppID/668580/save/native-appdata-local/Saved/SaveGames/1.sav",
+      "size": 145296,
+      "sha256": "BF62ACEDB1D5F4BA9D5F3CA73D3D2A15691386F690FA3536C710B895B45C1894"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\2.sav",
+      "sourcePath": "%LOCALAPPDATA%\\AtomicHeart\\Saved\\SaveGames\\2.sav",
+      "repoPath": "AppID/668580/save/native-appdata-local/Saved/SaveGames/2.sav",
+      "size": 147785,
+      "sha256": "B983880CC1B36BC707691D9EB972B447934992ECD9569DE615ECBE8085891596"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\3.sav",
+      "sourcePath": "%LOCALAPPDATA%\\AtomicHeart\\Saved\\SaveGames\\3.sav",
+      "repoPath": "AppID/668580/save/native-appdata-local/Saved/SaveGames/3.sav",
+      "size": 160009,
+      "sha256": "BBBF4F3C5CAD5F6DEBCEF788D9B7B1CA49F42091A4FE374F59F9674F5778AC66"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\4.sav",
+      "sourcePath": "%LOCALAPPDATA%\\AtomicHeart\\Saved\\SaveGames\\4.sav",
+      "repoPath": "AppID/668580/save/native-appdata-local/Saved/SaveGames/4.sav",
+      "size": 188279,
+      "sha256": "D77D4942EF665126151D4633566DF60E6510E5E308E3184FDE2AFF562BA59791"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\5.sav",
+      "sourcePath": "%LOCALAPPDATA%\\AtomicHeart\\Saved\\SaveGames\\5.sav",
+      "repoPath": "AppID/668580/save/native-appdata-local/Saved/SaveGames/5.sav",
+      "size": 259910,
+      "sha256": "09541D301751B34526D934B472F0DE023DEAA9FA3C81D524E76E43F17FC6AE40"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\6.sav",
+      "sourcePath": "%LOCALAPPDATA%\\AtomicHeart\\Saved\\SaveGames\\6.sav",
+      "repoPath": "AppID/668580/save/native-appdata-local/Saved/SaveGames/6.sav",
+      "size": 301848,
+      "sha256": "091C7D367BDB1EDCF9B7C17C7F654F5BAEB2F989D1019C8A8FD272A704B7DF34"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\9.sav",
+      "sourcePath": "%LOCALAPPDATA%\\AtomicHeart\\Saved\\SaveGames\\9.sav",
+      "repoPath": "AppID/668580/save/native-appdata-local/Saved/SaveGames/9.sav",
+      "size": 384079,
+      "sha256": "D02EDBD6352392A8CC8A325D8E6D5303A04944418775A610A19C08C890B9CE95"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\FlashlightSave.sav",
+      "sourcePath": "%LOCALAPPDATA%\\AtomicHeart\\Saved\\SaveGames\\FlashlightSave.sav",
+      "repoPath": "AppID/668580/save/native-appdata-local/Saved/SaveGames/FlashlightSave.sav",
+      "size": 1350,
+      "sha256": "E447EA72D9AA1B34E5ADA97F3F4258F7D12E77B4A1254A5989F7784ABEAA8F3A"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\ModLoaderSaves.sav",
+      "sourcePath": "%LOCALAPPDATA%\\AtomicHeart\\Saved\\SaveGames\\ModLoaderSaves.sav",
+      "repoPath": "AppID/668580/save/native-appdata-local/Saved/SaveGames/ModLoaderSaves.sav",
+      "size": 1323,
+      "sha256": "36D91EE236AC1114DC76BD79FC3C3F34CFC0128E1BFC1E31F7AE87BAC7CBA652"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\PersistentData2.sav",
+      "sourcePath": "%LOCALAPPDATA%\\AtomicHeart\\Saved\\SaveGames\\PersistentData2.sav",
+      "repoPath": "AppID/668580/save/native-appdata-local/Saved/SaveGames/PersistentData2.sav",
+      "size": 1205,
+      "sha256": "8182AA42213919258E35E51658CC08F748AA89FD2ED9E6204940F1467DD91C59"
+    }
+  ],
   "repositoryFolder": "AppID/668580"
 }
