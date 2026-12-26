@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-multiversus",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Achievements.sav",
+      "sourcePath": "%LOCALAPPDATA%\\MultiVersus\\Saved\\SaveGames\\Achievements.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/MultiVersus/save/Saved/SaveGames/Achievements.sav",
+      "size": 2345,
+      "sha256": "F7F3E1786DDBBE2074ED9E7E8DA09EFB07C47C665A37B1B656EAC400DBAEE22C"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\InputBindingsV8.sav",
+      "sourcePath": "%LOCALAPPDATA%\\MultiVersus\\Saved\\SaveGames\\InputBindingsV8.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/MultiVersus/save/Saved/SaveGames/InputBindingsV8.sav",
+      "size": 94238,
+      "sha256": "8234C98EF48B88D39DE077509A18E84777778F187DDB3373E0F0D8D8D2C71655"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\RiftBuddyLoadoutSaveData.sav",
+      "sourcePath": "%LOCALAPPDATA%\\MultiVersus\\Saved\\SaveGames\\RiftBuddyLoadoutSaveData.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/MultiVersus/save/Saved/SaveGames/RiftBuddyLoadoutSaveData.sav",
+      "size": 1998,
+      "sha256": "9BFB4C49FA461891B4A367069A8C940ED83B23E506A8A14E8218AFD9DFB16E58"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\StoreNotificationsData.sav",
+      "sourcePath": "%LOCALAPPDATA%\\MultiVersus\\Saved\\SaveGames\\StoreNotificationsData.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/MultiVersus/save/Saved/SaveGames/StoreNotificationsData.sav",
+      "size": 5437,
+      "sha256": "837DAADAC80B4C3230DEED4242B3AEAC3158CB9D6B70FF4F4A2D9BB612693908"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\analytics_save.sav",
+      "sourcePath": "%LOCALAPPDATA%\\MultiVersus\\Saved\\SaveGames\\analytics_save.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/MultiVersus/save/Saved/SaveGames/analytics_save.sav",
+      "size": 5264,
+      "sha256": "BCC6687FB1DBFAFDF0F733EF8CAC4D5A4CC74B227E2C59DAE053F4136E8C069B"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/MultiVersus"
+}
