@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-lms",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Manifest.sav",
+      "sourcePath": "%LOCALAPPDATA%\\FortniteGame\\Saved\\LMS\\Manifest.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LMS/save/Manifest.sav",
+      "size": 3866,
+      "sha256": "BD1F00D72764302686984A6F34C8FACC10F3AC5175D6414D0031AC2034B55FC5"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/LMS"
+}
