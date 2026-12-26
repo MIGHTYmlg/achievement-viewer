@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-hw2",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Slot0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\HW2\\Saved\\SaveGames\\Slot0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/HW2/save/Saved/SaveGames/Slot0.sav",
+      "size": 3193,
+      "sha256": "97E3C5A74D50FD7579A4365BEB1A29585C2E914D8E5F7C02FBECBA258B3BD67D"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Slot1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\HW2\\Saved\\SaveGames\\Slot1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/HW2/save/Saved/SaveGames/Slot1.sav",
+      "size": 1608,
+      "sha256": "08469C658E45397B88D3EF507DEE96C26CFD4430F535AD0FDE97756CF76D7018"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/HW2"
+}
