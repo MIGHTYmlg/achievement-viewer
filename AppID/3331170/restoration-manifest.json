@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "3331170",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\FTUE.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Pagoda\\Saved\\SaveGames\\FTUE.sav",
+      "repoPath": "AppID/3331170/save/native-appdata-local/Saved/SaveGames/FTUE.sav",
+      "size": 1995,
+      "sha256": "F67C2A34C984541AAE953A6214DA038B034A3E6C308148C2C2C1B8BEEBE1A17A"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\ID_Arena.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Pagoda\\Saved\\SaveGames\\ID_Arena.sav",
+      "repoPath": "AppID/3331170/save/native-appdata-local/Saved/SaveGames/ID_Arena.sav",
+      "size": 2485,
+      "sha256": "7347F9476CCAB4548A7FB847A3B14094FE0FD9E8DF408CA1B139B8F0D798829B"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\PagodaBrainCloudSave.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Pagoda\\Saved\\SaveGames\\PagodaBrainCloudSave.sav",
+      "repoPath": "AppID/3331170/save/native-appdata-local/Saved/SaveGames/PagodaBrainCloudSave.sav",
+      "size": 1995,
+      "sha256": "AB969B8FE88A1D75466E8084AB33E66304871BAC6908612FEE360695885C3D0D"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\PagodaGP_Main.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Pagoda\\Saved\\SaveGames\\PagodaGP_Main.sav",
+      "repoPath": "AppID/3331170/save/native-appdata-local/Saved/SaveGames/PagodaGP_Main.sav",
+      "size": 96206,
+      "sha256": "9EE6ABC2DB3EDD0DC045BFE4801FE72F33053AB59CFAA049F1CAB91C3DC14598"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\PagodaPT_M_0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Pagoda\\Saved\\SaveGames\\PagodaPT_M_0.sav",
+      "repoPath": "AppID/3331170/save/native-appdata-local/Saved/SaveGames/PagodaPT_M_0.sav",
+      "size": 621943,
+      "sha256": "B84CB826F2CD59B5F1171D9B2C56BC1E22187B8EE47A5B91F595A750F1B0F844"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\PagodaPlayHistorySaveGame.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Pagoda\\Saved\\SaveGames\\PagodaPlayHistorySaveGame.sav",
+      "repoPath": "AppID/3331170/save/native-appdata-local/Saved/SaveGames/PagodaPlayHistorySaveGame.sav",
+      "size": 3633,
+      "sha256": "D23E72FAA09A9B25101F42F9EBCB6038550D56BB59AF8B4FAA5C47A867286BF4"
+    }
+  ],
+  "repositoryFolder": "AppID/3331170"
+}
