@@ -4,6 +4,15 @@
   "achievementFormat": "json",
   "achievementSourcePath": "%LOCALAPPDATA%\\AchievementSync\\metadata\\4461460\\achievements.json",
   "achievementSourceName": "achievements.json",
-  "saves": [],
+  "saves": [
+    {
+      "rootKey": "LocalLow Saves",
+      "relativePath": "MIGHTY.save",
+      "sourcePath": "%USERPROFILE%\\AppData\\LocalLow\\CozyPlay\\Fantasy Blacksmith Simulator\\Saves\\MIGHTY.save",
+      "repoPath": "AppID/4461460/save/MIGHTY.save",
+      "size": 24851,
+      "sha256": "5EB974935FBCBD570F5082FDA7E0B4F5866E2810E34E7E2AFFF7005B932FC7AC"
+    }
+  ],
   "repositoryFolder": "AppID/4461460"
 }
