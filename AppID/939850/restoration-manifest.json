@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "appId": "939850",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\MPSaveSlot0001x8051076a08da.sav",
+      "sourcePath": "%LOCALAPPDATA%\\ManOfMedan\\Saved\\SaveGames\\MPSaveSlot0001x8051076a08da.sav",
+      "repoPath": "AppID/939850/save/native-appdata-local/Saved/SaveGames/MPSaveSlot0001x8051076a08da.sav",
+      "size": 3261240,
+      "sha256": "BD51DE5C62E71810D6B44CC89341705C4965075DAF99601A883260373F743A96"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\OptionPCOnly.sav",
+      "sourcePath": "%LOCALAPPDATA%\\ManOfMedan\\Saved\\SaveGames\\OptionPCOnly.sav",
+      "repoPath": "AppID/939850/save/native-appdata-local/Saved/SaveGames/OptionPCOnly.sav",
+      "size": 21970,
+      "sha256": "9E86DCC63AC716CC6B7FAD39CDC7A14D175FEA359876A064AEBB6ABDDF86CFB5"
+    }
+  ],
+  "repositoryFolder": "AppID/939850"
+}
