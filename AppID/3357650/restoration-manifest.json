@@ -4,6 +4,31 @@
   "achievementFormat": "json",
   "achievementSourcePath": "%LOCALAPPDATA%\\AchievementSync\\metadata\\3357650\\achievements.json",
   "achievementSourceName": "achievements.json",
-  "saves": [],
+  "saves": [
+    {
+      "rootKey": "GSE Saves",
+      "relativePath": "win64_save\\data00-1.bin",
+      "sourcePath": "%APPDATA%\\GSE Saves\\3357650\\remote\\win64_save\\data00-1.bin",
+      "repoPath": "AppID/3357650/save/win64_save/data00-1.bin",
+      "size": 131756,
+      "sha256": "21712575DBC9C826D77ED4A8FA99D84DB54523F7FD9268B76F10C2D1F38DDC08"
+    },
+    {
+      "rootKey": "GSE Saves",
+      "relativePath": "win64_save\\data000.bin",
+      "sourcePath": "%APPDATA%\\GSE Saves\\3357650\\remote\\win64_save\\data000.bin",
+      "repoPath": "AppID/3357650/save/win64_save/data000.bin",
+      "size": 3301244,
+      "sha256": "CE3B2FE3502B6F7BE1FF066B8D4B1E50758C93C12C7D867CFE01E2246470C3C7"
+    },
+    {
+      "rootKey": "GSE Saves",
+      "relativePath": "win64_save\\data001Slot.bin",
+      "sourcePath": "%APPDATA%\\GSE Saves\\3357650\\remote\\win64_save\\data001Slot.bin",
+      "repoPath": "AppID/3357650/save/win64_save/data001Slot.bin",
+      "size": 3301244,
+      "sha256": "2B5360B88219D497B080C620C90F6880601760E9F21A4578A9DD1FBFE3F04A67"
+    }
+  ],
   "repositoryFolder": "AppID/3357650"
 }
