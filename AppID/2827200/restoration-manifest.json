@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "appId": "2827200",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "LocalLow Save",
+      "relativePath": "76561198207674664\\MMGameData01.sav",
+      "sourcePath": "%USERPROFILE%\\AppData\\LocalLow\\ReLUGames\\MIMESIS\\Save\\76561198207674664\\MMGameData01.sav",
+      "repoPath": "AppID/2827200/save/76561198207674664/MMGameData01.sav",
+      "size": 540,
+      "sha256": "DFDE3FFAD1CB7DD678F02D75FAC847228E0B2E0D938B16D820707F3930D0EE3D"
+    },
+    {
+      "rootKey": "LocalLow Save",
+      "relativePath": "76561198207674664\\MMGameData01A.sav",
+      "sourcePath": "%USERPROFILE%\\AppData\\LocalLow\\ReLUGames\\MIMESIS\\Save\\76561198207674664\\MMGameData01A.sav",
+      "repoPath": "AppID/2827200/save/76561198207674664/MMGameData01A.sav",
+      "size": 257,
+      "sha256": "A925D4D83678B664091F51F9A0EEC65EBBC01248BDA27D0CF1CB2FE518AA31F6"
+    }
+  ],
+  "repositoryFolder": "AppID/2827200"
+}
