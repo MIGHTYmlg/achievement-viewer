@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-hellbladegame",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\HellbladeExtSaveData.sav",
+      "sourcePath": "%LOCALAPPDATA%\\HellbladeGame\\Saved\\SaveGames\\HellbladeExtSaveData.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/HellbladeGame/save/Saved/SaveGames/HellbladeExtSaveData.sav",
+      "size": 3593,
+      "sha256": "B88085539397B0F77DF4B22709962583D2AC73661AF4B60F9B700AF4DBC67303"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\HellbladeSave_0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\HellbladeGame\\Saved\\SaveGames\\HellbladeSave_0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/HellbladeGame/save/Saved/SaveGames/HellbladeSave_0.sav",
+      "size": 56848,
+      "sha256": "F887903DC04F56C4CBEF5F2AB4766B958BF5B284DBCB5BFB90905BBB64FE94F9"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/HellbladeGame"
+}
