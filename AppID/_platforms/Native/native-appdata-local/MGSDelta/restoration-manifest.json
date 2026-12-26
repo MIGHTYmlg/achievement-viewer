@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-mgsdelta",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561198199440856\\SaveGames1_0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\MGSDelta\\Saved\\SaveGames\\76561198199440856\\SaveGames1_0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/MGSDelta/save/Saved/SaveGames/76561198199440856/SaveGames1_0.sav",
+      "size": 80972,
+      "sha256": "133FBD5453DF3D87199AFCFAD45DCC00611A3E6BF4C69562A1403D4AC4B08767"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561198199440856\\SaveGames1_1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\MGSDelta\\Saved\\SaveGames\\76561198199440856\\SaveGames1_1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/MGSDelta/save/Saved/SaveGames/76561198199440856/SaveGames1_1.sav",
+      "size": 81494,
+      "sha256": "FEED668EE7CD9D607414E7599AD5183C0F75285B073D79D14AD4D1137734DB4E"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561198199440856\\SaveGamesAutoSave_0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\MGSDelta\\Saved\\SaveGames\\76561198199440856\\SaveGamesAutoSave_0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/MGSDelta/save/Saved/SaveGames/76561198199440856/SaveGamesAutoSave_0.sav",
+      "size": 81326,
+      "sha256": "C725049DA56FDF89ABD445C217A4064C08C74A5CFB0557462270DB62531753C7"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561198199440856\\SaveGamesAutoSave_1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\MGSDelta\\Saved\\SaveGames\\76561198199440856\\SaveGamesAutoSave_1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/MGSDelta/save/Saved/SaveGames/76561198199440856/SaveGamesAutoSave_1.sav",
+      "size": 81458,
+      "sha256": "88E7CF84727CC8253B3BF300D6416FDCFA340E60D265DFB8E8086315DF109884"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561198199440856\\UserProfile_0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\MGSDelta\\Saved\\SaveGames\\76561198199440856\\UserProfile_0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/MGSDelta/save/Saved/SaveGames/76561198199440856/UserProfile_0.sav",
+      "size": 74533,
+      "sha256": "47A7143183E97E41BD6A32D9C33A5B472AB63042517EAC71B181986D974D6459"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561198199440856\\UserProfile_1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\MGSDelta\\Saved\\SaveGames\\76561198199440856\\UserProfile_1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/MGSDelta/save/Saved/SaveGames/76561198199440856/UserProfile_1.sav",
+      "size": 74533,
+      "sha256": "BCF8CAF0A1E5D55CB8A25E05F1FD73E86282EDF19EE4B045725579FC4D86D144"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/MGSDelta"
+}
