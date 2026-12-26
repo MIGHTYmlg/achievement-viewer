@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-roaming-renpy",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "SlaythePrincess-1651597024\\1-1-LT1.save",
+      "sourcePath": "%APPDATA%\\RenPy\\SlaythePrincess-1651597024\\1-1-LT1.save",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/RenPy/save/SlaythePrincess-1651597024/1-1-LT1.save",
+      "size": 367363,
+      "sha256": "A142195ED18476F2FCAA99CB3B87D06CF7E9BC17AB256F5F3CBD49BAA826A913"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "SlaythePrincess-1651597024\\auto-1-LT1.save",
+      "sourcePath": "%APPDATA%\\RenPy\\SlaythePrincess-1651597024\\auto-1-LT1.save",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/RenPy/save/SlaythePrincess-1651597024/auto-1-LT1.save",
+      "size": 367358,
+      "sha256": "2EAAA22B45F1EA4FC0D30196977FF5E71D645CE0E1CC0ED426796229512ED9BD"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "SlaythePrincess-1651597024\\auto-10-LT1.save",
+      "sourcePath": "%APPDATA%\\RenPy\\SlaythePrincess-1651597024\\auto-10-LT1.save",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/RenPy/save/SlaythePrincess-1651597024/auto-10-LT1.save",
+      "size": 315602,
+      "sha256": "C79DA58C6B6B1E6DBA3A3D5F19B6B2235BC3AE7CA7BBF58D971547C41D1BE416"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "SlaythePrincess-1651597024\\auto-2-LT1.save",
+      "sourcePath": "%APPDATA%\\RenPy\\SlaythePrincess-1651597024\\auto-2-LT1.save",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/RenPy/save/SlaythePrincess-1651597024/auto-2-LT1.save",
+      "size": 367809,
+      "sha256": "3B2DC3DDF7B528767F06E144A78F13767DFA1C0AC9A3CE05DF5131EB23E4221B"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "SlaythePrincess-1651597024\\auto-3-LT1.save",
+      "sourcePath": "%APPDATA%\\RenPy\\SlaythePrincess-1651597024\\auto-3-LT1.save",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/RenPy/save/SlaythePrincess-1651597024/auto-3-LT1.save",
+      "size": 372239,
+      "sha256": "714AF0C8D3F66A2BFB0C787043D2EDB7549FB605DB73CAA925C46F977CD61224"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "SlaythePrincess-1651597024\\auto-4-LT1.save",
+      "sourcePath": "%APPDATA%\\RenPy\\SlaythePrincess-1651597024\\auto-4-LT1.save",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/RenPy/save/SlaythePrincess-1651597024/auto-4-LT1.save",
+      "size": 373081,
+      "sha256": "3299839C4E9610D3C032A1820DEACA923F245DF42764440F6252598E5AA3E030"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "SlaythePrincess-1651597024\\auto-5-LT1.save",
+      "sourcePath": "%APPDATA%\\RenPy\\SlaythePrincess-1651597024\\auto-5-LT1.save",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/RenPy/save/SlaythePrincess-1651597024/auto-5-LT1.save",
+      "size": 372732,
+      "sha256": "9A3EA06922CEA1DEEECCC306C3AE6A98A3B2A20805ADB7C70877D31E5AD010C2"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "SlaythePrincess-1651597024\\auto-6-LT1.save",
+      "sourcePath": "%APPDATA%\\RenPy\\SlaythePrincess-1651597024\\auto-6-LT1.save",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/RenPy/save/SlaythePrincess-1651597024/auto-6-LT1.save",
+      "size": 369944,
+      "sha256": "C95C72ECA1F4D36C82ABD4288E09B30446A2D2458A99A82A40985D468F9289ED"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "SlaythePrincess-1651597024\\auto-7-LT1.save",
+      "sourcePath": "%APPDATA%\\RenPy\\SlaythePrincess-1651597024\\auto-7-LT1.save",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/RenPy/save/SlaythePrincess-1651597024/auto-7-LT1.save",
+      "size": 371014,
+      "sha256": "6EEDAB14463047D47FF98104A97FC5A8D1FA893E449B28D3CC48D46E84F65611"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "SlaythePrincess-1651597024\\auto-8-LT1.save",
+      "sourcePath": "%APPDATA%\\RenPy\\SlaythePrincess-1651597024\\auto-8-LT1.save",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/RenPy/save/SlaythePrincess-1651597024/auto-8-LT1.save",
+      "size": 376670,
+      "sha256": "90FDE74936E0E94EA076168ED0FCB961E6DA9225077BFAD8C10F794B2D0C362A"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "SlaythePrincess-1651597024\\auto-9-LT1.save",
+      "sourcePath": "%APPDATA%\\RenPy\\SlaythePrincess-1651597024\\auto-9-LT1.save",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/RenPy/save/SlaythePrincess-1651597024/auto-9-LT1.save",
+      "size": 330762,
+      "sha256": "A78FA70B02D41C1740C58A9CA5A39855A3BDC41125BFA8821FD0F6450A92CB5D"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-roaming/RenPy"
+}
