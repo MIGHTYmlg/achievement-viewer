@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-lis2",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\GameSave_Slot0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Dontnod\\76561200060458640\\LIS2\\Saved\\SaveGames\\GameSave_Slot0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LIS2/save/Saved/SaveGames/GameSave_Slot0.sav",
+      "size": 2812642,
+      "sha256": "D290EDBE8FF68725E2CCB73A62CBBC454439F64EA82432333CA4E22ACAC694C5"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\GameSave_Slot1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Dontnod\\76561200060458640\\LIS2\\Saved\\SaveGames\\GameSave_Slot1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LIS2/save/Saved/SaveGames/GameSave_Slot1.sav",
+      "size": 2811282,
+      "sha256": "82506E222A905D0D3F7DFCEAC9AF127CA5D7465ADFFD18AA60E94CCCBF965632"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/LIS2"
+}
