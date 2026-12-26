@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-lion",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\ActiveUser.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Lion\\Saved\\SaveGames\\ActiveUser.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Lion/save/Saved/SaveGames/ActiveUser.sav",
+      "size": 1887,
+      "sha256": "228EC8D3E76113B03F9E3096948E12938B7C3C7D23001FBC3004C01EC89DCCD3"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\LegalNotices.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Lion\\Saved\\SaveGames\\LegalNotices.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Lion/save/Saved/SaveGames/LegalNotices.sav",
+      "size": 283323,
+      "sha256": "26265C8AE5D706B94DB70001DE3DCB71B848FE6C3359F477E84E4968E28A0A39"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\OfflineEntitlements.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Lion\\Saved\\SaveGames\\OfflineEntitlements.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Lion/save/Saved/SaveGames/OfflineEntitlements.sav",
+      "size": 18190,
+      "sha256": "260D56EEF13017E1B7438486C6C01022137F1C6D7DC98014FFB384335712807F"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/Lion"
+}
