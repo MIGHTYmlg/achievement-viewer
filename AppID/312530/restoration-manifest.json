@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "appId": "312530",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "Steam appmanifest",
+      "relativePath": "DuckGame.XML",
+      "sourcePath": "%ProgramFiles(x86)%\\Steam\\steamapps\\common\\Duck Game\\DuckGame.XML",
+      "repoPath": "AppID/312530/save/DuckGame.XML",
+      "size": 93630,
+      "sha256": "952AC5C7DAD8FE495B53A72A867556E523627562961AE8B653B7EA8C73121B67"
+    },
+    {
+      "rootKey": "Steam appmanifest",
+      "relativePath": "NAudio.xml",
+      "sourcePath": "%ProgramFiles(x86)%\\Steam\\steamapps\\common\\Duck Game\\NAudio.xml",
+      "repoPath": "AppID/312530/save/NAudio.xml",
+      "size": 1060560,
+      "sha256": "DE0C3C227EDC0BC330AEB2AF8BD7AD971C3D0938587BCA89AB0078C2D0F6145D"
+    }
+  ],
+  "repositoryFolder": "AppID/312530"
+}
