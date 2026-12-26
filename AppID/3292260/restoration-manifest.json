@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "appId": "3292260",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveSlotList.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Amenti\\Saved\\SaveGames\\SaveSlotList.sav",
+      "repoPath": "AppID/3292260/save/native-appdata-local/Saved/SaveGames/SaveSlotList.sav",
+      "size": 1610,
+      "sha256": "79BC9C020CFB8891237B51BC9F217731A501636415A96793FFC5474F637994B4"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Slot1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Amenti\\Saved\\SaveGames\\Slot1.sav",
+      "repoPath": "AppID/3292260/save/native-appdata-local/Saved/SaveGames/Slot1.sav",
+      "size": 84410,
+      "sha256": "397025A4760AD02099A8C98AB382DABC97EA4EA07D926DD684DA59187FA94479"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Slot2.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Amenti\\Saved\\SaveGames\\Slot2.sav",
+      "repoPath": "AppID/3292260/save/native-appdata-local/Saved/SaveGames/Slot2.sav",
+      "size": 269814,
+      "sha256": "BB6EEF9E8628194FDA1DF98854D83EE8A45A40DF4E1D1DA950386C5D689A1079"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Slot3.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Amenti\\Saved\\SaveGames\\Slot3.sav",
+      "repoPath": "AppID/3292260/save/native-appdata-local/Saved/SaveGames/Slot3.sav",
+      "size": 766307,
+      "sha256": "BE667A4991FDE7F481A50C84DED8ADD4CF19390DA1BCE3CF37932F79EA090A28"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Slot4.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Amenti\\Saved\\SaveGames\\Slot4.sav",
+      "repoPath": "AppID/3292260/save/native-appdata-local/Saved/SaveGames/Slot4.sav",
+      "size": 481887,
+      "sha256": "E6DAF64CC5AEAB503CBDE9BD51A5361DB5018F6A538563BD62EF12618CDD8DC8"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Slot5.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Amenti\\Saved\\SaveGames\\Slot5.sav",
+      "repoPath": "AppID/3292260/save/native-appdata-local/Saved/SaveGames/Slot5.sav",
+      "size": 533754,
+      "sha256": "B11A2FD96B900246E03F78D6D9315190944B5DD76FE8E62F4779DAFFFADDF7DB"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Slot6.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Amenti\\Saved\\SaveGames\\Slot6.sav",
+      "repoPath": "AppID/3292260/save/native-appdata-local/Saved/SaveGames/Slot6.sav",
+      "size": 897645,
+      "sha256": "4300E60D768D9F4FA5ABAFAB965B89D4AB4916B1D9F6C7E85FFD1B2E13ED12B2"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Slot7.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Amenti\\Saved\\SaveGames\\Slot7.sav",
+      "repoPath": "AppID/3292260/save/native-appdata-local/Saved/SaveGames/Slot7.sav",
+      "size": 838035,
+      "sha256": "F3928796992A45F79BAC860590519AAB1783C32F7A12B5B2CF5F56A23E133D09"
+    }
+  ],
+  "repositoryFolder": "AppID/3292260"
+}
