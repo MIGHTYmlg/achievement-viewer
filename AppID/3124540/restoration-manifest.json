@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "appId": "3124540",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561198207674664.save",
+      "sourcePath": "%LOCALAPPDATA%\\FarFarWest\\Saved\\SaveGames\\76561198207674664.save",
+      "repoPath": "AppID/3124540/save/native-appdata-local/Saved/SaveGames/76561198207674664.save",
+      "size": 7088,
+      "sha256": "F0F5203EA80B6FCD0E76F75C46B5B92C9F5C9624B1B145A3691C52CFE754F02E"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\backup_2026_5_14_13_56_11.sav",
+      "sourcePath": "%LOCALAPPDATA%\\FarFarWest\\Saved\\SaveGames\\backup_2026_5_14_13_56_11.sav",
+      "repoPath": "AppID/3124540/save/native-appdata-local/Saved/SaveGames/backup_2026_5_14_13_56_11.sav",
+      "size": 2032,
+      "sha256": "A1199A66FAB245FBF2181C7626F20196E671010D067A9EA8D08DD013BF641908"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\backup_2026_5_14_14_26_15.sav",
+      "sourcePath": "%LOCALAPPDATA%\\FarFarWest\\Saved\\SaveGames\\backup_2026_5_14_14_26_15.sav",
+      "repoPath": "AppID/3124540/save/native-appdata-local/Saved/SaveGames/backup_2026_5_14_14_26_15.sav",
+      "size": 8224,
+      "sha256": "C0D1B41712254EFE5F5D4A337CA50653C6FBC875E836841026C52E2A108883E2"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\backup_2026_5_14_14_4_41.sav",
+      "sourcePath": "%LOCALAPPDATA%\\FarFarWest\\Saved\\SaveGames\\backup_2026_5_14_14_4_41.sav",
+      "repoPath": "AppID/3124540/save/native-appdata-local/Saved/SaveGames/backup_2026_5_14_14_4_41.sav",
+      "size": 8256,
+      "sha256": "53BAEE15558AE3F5DD6F4BD7C7D54CA8A951EDB662B68D8C2A659679AEC9F02F"
+    }
+  ],
+  "repositoryFolder": "AppID/3124540"
+}
