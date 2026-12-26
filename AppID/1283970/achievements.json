@@ -1,0 +1,110 @@
+{
+  "ASSIGN_DEFAULT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ASSIGN_EFFECT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ASSIGN_HIDDEN": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ASSIGN_MANUAL": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ASSIGN_NOODLE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ASSIGN_PRESET": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CREATE_ANIMATED": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CREATE_BASIC": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CREATE_IMPORT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CREATE_PIXELS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LIKES_GIVEN_10": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LIKES_GIVEN_2": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LIKES_GIVEN_50": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LIKES_GOTTEN_2": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LIKES_GOTTEN_20": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LIKES_GOTTEN_5": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "PUBLISH_BUNDLE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "PUBLISH_BUNDLE_MULTIROLE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "PUBLISH_PRESET": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "QUALITY_PIXELY": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SUBSCRIBES_GIVEN_1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SUBSCRIBES_GIVEN_10": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SUBSCRIBES_GIVEN_50": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TWEAK_GLOW": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TWEAK_SIZE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WELCOME": {
+    "earned": true,
+    "earned_time": 1797991880
+  },
+  "WINDOW_LOCK": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
