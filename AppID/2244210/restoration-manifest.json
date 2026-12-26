@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "2244210",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveData.sav",
+      "sourcePath": "%LOCALAPPDATA%\\EchoesofAincrad\\Saved\\SaveGames\\SaveData.sav",
+      "repoPath": "AppID/2244210/save/native-appdata-local/Saved/SaveGames/SaveData.sav",
+      "size": 73328,
+      "sha256": "B44DB1192070C39C197325300A9D9D1A3322038FD62D1F4E1A5D23797D608CA5"
+    }
+  ],
+  "repositoryFolder": "AppID/2244210"
+}
