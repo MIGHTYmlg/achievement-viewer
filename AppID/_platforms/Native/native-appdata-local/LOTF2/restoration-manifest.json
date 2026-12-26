@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-lotf2",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\GeneralSave.sav",
+      "sourcePath": "%LOCALAPPDATA%\\LOTF2\\Saved\\SaveGames\\GeneralSave.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LOTF2/save/Saved/SaveGames/GeneralSave.sav",
+      "size": 4542,
+      "sha256": "9F1EA48245B856F46D43BEB7B58A8B71F90DB97479E25142B01F02EB58DB7227"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\GeneralSave_b1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\LOTF2\\Saved\\SaveGames\\GeneralSave_b1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LOTF2/save/Saved/SaveGames/GeneralSave_b1.sav",
+      "size": 4542,
+      "sha256": "51815DBC8BFD24B8B1DB492D40344C1BA9EB0F9D19A3C41EBE2E7BB47CE12DC2"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\GeneralSave_b2.sav",
+      "sourcePath": "%LOCALAPPDATA%\\LOTF2\\Saved\\SaveGames\\GeneralSave_b2.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LOTF2/save/Saved/SaveGames/GeneralSave_b2.sav",
+      "size": 4540,
+      "sha256": "76911945A9978E6578B8E607F69A183F9FD8CC5CAE12D65E6FE2815A63FBC19F"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Photo00.sav",
+      "sourcePath": "%LOCALAPPDATA%\\LOTF2\\Saved\\SaveGames\\Photo00.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LOTF2/save/Saved/SaveGames/Photo00.sav",
+      "size": 820703,
+      "sha256": "A4F8493C02870DC566F744447F81CC82B15B2CFE0F60942E43719DAC042A6EEF"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Save00.sav",
+      "sourcePath": "%LOCALAPPDATA%\\LOTF2\\Saved\\SaveGames\\Save00.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LOTF2/save/Saved/SaveGames/Save00.sav",
+      "size": 2502362,
+      "sha256": "FF659C1217E46FBA24526897D72976ACF501934724094890B978401A95D39810"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Save00_b1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\LOTF2\\Saved\\SaveGames\\Save00_b1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LOTF2/save/Saved/SaveGames/Save00_b1.sav",
+      "size": 2501536,
+      "sha256": "D6D2515035357B3B5B5F3D4C709A1051249F18FC7A8D3A19D5EE9A6A6D44C6AF"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Save00_b2.sav",
+      "sourcePath": "%LOCALAPPDATA%\\LOTF2\\Saved\\SaveGames\\Save00_b2.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LOTF2/save/Saved/SaveGames/Save00_b2.sav",
+      "size": 2502340,
+      "sha256": "01038C04E3443EB1E81E2AE39BBC6EBD1A32F781484DD5BF7439AAD0E6961FA3"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Save01_b1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\LOTF2\\Saved\\SaveGames\\Save01_b1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LOTF2/save/Saved/SaveGames/Save01_b1.sav",
+      "size": 75900,
+      "sha256": "75B98A051F774B133BFABD9E12A738A3AFB14959DB7D5266F327A3789EB7E980"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Save02_b1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\LOTF2\\Saved\\SaveGames\\Save02_b1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LOTF2/save/Saved/SaveGames/Save02_b1.sav",
+      "size": 1064448,
+      "sha256": "F2066F3698C9B44398BF863F931BBFAA0961D58F1841928C0B4B78CB0AA40AAF"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Save03_b1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\LOTF2\\Saved\\SaveGames\\Save03_b1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LOTF2/save/Saved/SaveGames/Save03_b1.sav",
+      "size": 1113798,
+      "sha256": "406621EBB02EAF667157ABA0060E1B8E246067B342CCE04B9793A69424C8532D"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Save04_b1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\LOTF2\\Saved\\SaveGames\\Save04_b1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LOTF2/save/Saved/SaveGames/Save04_b1.sav",
+      "size": 1202864,
+      "sha256": "B0A7AF7F35F8918845EB965A38A00CAD1F2F9E7D3FB5662BB2F76321AC11A643"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Save05_b1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\LOTF2\\Saved\\SaveGames\\Save05_b1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LOTF2/save/Saved/SaveGames/Save05_b1.sav",
+      "size": 1320571,
+      "sha256": "D27EDD84A95FDB077CBC67E70B3229D051A2E9529DF8A2C4CA3653AC814FB83F"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Save06_b1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\LOTF2\\Saved\\SaveGames\\Save06_b1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LOTF2/save/Saved/SaveGames/Save06_b1.sav",
+      "size": 1582001,
+      "sha256": "57015A649798C518BE6A1863438C91064C9379FBE2D756CC79AAB2CFA37E9FFA"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Save07_b1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\LOTF2\\Saved\\SaveGames\\Save07_b1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LOTF2/save/Saved/SaveGames/Save07_b1.sav",
+      "size": 1635636,
+      "sha256": "01B7D704ADB52B5E6BC2F744957352ABDDDEB1299428F38EBFA174FAEC5A0517"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Save08_b1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\LOTF2\\Saved\\SaveGames\\Save08_b1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LOTF2/save/Saved/SaveGames/Save08_b1.sav",
+      "size": 2087020,
+      "sha256": "4CD28FA66DA058469354616910EE19D4B5374BB50E96C49C9E5C8CE911FE290F"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Save09_b1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\LOTF2\\Saved\\SaveGames\\Save09_b1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LOTF2/save/Saved/SaveGames/Save09_b1.sav",
+      "size": 2285218,
+      "sha256": "C3D674D9542912651209D4CA391EDCDA471BFCBEA1DC9AFCA506C139EBEA57D0"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Save10_b1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\LOTF2\\Saved\\SaveGames\\Save10_b1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LOTF2/save/Saved/SaveGames/Save10_b1.sav",
+      "size": 2350658,
+      "sha256": "E320F34C37B615AF7BB6E412A64E460C6CB10F7EAF1A6A5611176FD62E9D403A"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Save11_b1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\LOTF2\\Saved\\SaveGames\\Save11_b1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LOTF2/save/Saved/SaveGames/Save11_b1.sav",
+      "size": 2391550,
+      "sha256": "77B2201B7A5803D45BCAD83993102A79E137271598C3F60A5570192FBBF7BF81"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Save12_b1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\LOTF2\\Saved\\SaveGames\\Save12_b1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LOTF2/save/Saved/SaveGames/Save12_b1.sav",
+      "size": 2465195,
+      "sha256": "B6CB9DAC32E20378E54A2A2481B51627B5090455B409848AACF499F979237FEB"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/LOTF2"
+}
