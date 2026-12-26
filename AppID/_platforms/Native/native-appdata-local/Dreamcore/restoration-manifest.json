@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-dreamcore",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\ACH.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Dreamcore\\Saved\\SaveGames\\ACH.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Dreamcore/save/Saved/SaveGames/ACH.sav",
+      "size": 2356,
+      "sha256": "A4850F84B8D6D90F1FF8B7CC8E490C13ACB183EB4E0FB838BDD2AEC0B4430F96"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Achievements.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Dreamcore\\Saved\\SaveGames\\Achievements.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Dreamcore/save/Saved/SaveGames/Achievements.sav",
+      "size": 2018,
+      "sha256": "1BC2591D57CC648146E0754DD591E37F05777600253BE6DD9F08EC39C15AE87D"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Options.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Dreamcore\\Saved\\SaveGames\\Options.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Dreamcore/save/Saved/SaveGames/Options.sav",
+      "size": 2192,
+      "sha256": "9DAD1F71D79B91B885BB2B867448498E7A923AAA42DAC0A6C430EA589D8E1FA1"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Player.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Dreamcore\\Saved\\SaveGames\\Player.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Dreamcore/save/Saved/SaveGames/Player.sav",
+      "size": 5897,
+      "sha256": "4F6B5E371E53A0AE6FD43C4208B03227F442748B10F8E63E7EBF564D420F8D5A"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/Dreamcore"
+}
