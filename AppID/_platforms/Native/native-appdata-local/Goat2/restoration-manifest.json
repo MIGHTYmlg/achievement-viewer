@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-goat2",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\PlayerGoatSave.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Goat2\\Saved\\SaveGames\\PlayerGoatSave.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Goat2/save/Saved/SaveGames/PlayerGoatSave.sav",
+      "size": 6800,
+      "sha256": "A521341FD0EC209FF73BA32FFD85E86B160A33EDA1367214AD7A70EC3B2B4AB6"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\PlayerGoatSave_backup.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Goat2\\Saved\\SaveGames\\PlayerGoatSave_backup.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Goat2/save/Saved/SaveGames/PlayerGoatSave_backup.sav",
+      "size": 3968,
+      "sha256": "1B553B8BB87348428271204E4EEED147A82D51B3103FC6CD6A1708365E9DCC92"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\WorldCollectionSlot0_0_Map_Island_01.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Goat2\\Saved\\SaveGames\\WorldCollectionSlot0_0_Map_Island_01.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Goat2/save/Saved/SaveGames/WorldCollectionSlot0_0_Map_Island_01.sav",
+      "size": 3552,
+      "sha256": "8D7F5190963FC65FC29D6A96B9E09A3F6289E1C84BCDABE9969C56CA528950A3"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\WorldCollectionSlot0_0_Map_Island_01_backup.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Goat2\\Saved\\SaveGames\\WorldCollectionSlot0_0_Map_Island_01_backup.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Goat2/save/Saved/SaveGames/WorldCollectionSlot0_0_Map_Island_01_backup.sav",
+      "size": 2128,
+      "sha256": "5804E807E8AA564154503B560915D113D33FDD3255D7457D1FF9CF3ED26B2A1C"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\WorldSaveCollections_0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Goat2\\Saved\\SaveGames\\WorldSaveCollections_0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Goat2/save/Saved/SaveGames/WorldSaveCollections_0.sav",
+      "size": 1648,
+      "sha256": "E36E6EE55965D77B7D8688372E72BF029E99B1C9CB289642EF439F5EB2DC5B24"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/Goat2"
+}
