@@ -4,6 +4,23 @@
   "achievementFormat": "json",
   "achievementSourcePath": "%LOCALAPPDATA%\\AchievementSync\\metadata\\1567020\\achievements.json",
   "achievementSourceName": "achievements.json",
-  "saves": [],
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\MPSaveSlot0001x8051076a08da.sav",
+      "sourcePath": "%LOCALAPPDATA%\\TheDevilInMe\\Saved\\SaveGames\\MPSaveSlot0001x8051076a08da.sav",
+      "repoPath": "AppID/1567020/save/native-appdata-local/Saved/SaveGames/MPSaveSlot0001x8051076a08da.sav",
+      "size": 3427138,
+      "sha256": "499A92840D9F74D516EE22793BF082D828E8A03C92D6A21B6CB6663931544219"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\OptionPCOnly.sav",
+      "sourcePath": "%LOCALAPPDATA%\\TheDevilInMe\\Saved\\SaveGames\\OptionPCOnly.sav",
+      "repoPath": "AppID/1567020/save/native-appdata-local/Saved/SaveGames/OptionPCOnly.sav",
+      "size": 21987,
+      "sha256": "8CB518CBB1C2E8C24287B39849FF1CDA8258C2A24ED54D294469D65C6C6B808B"
+    }
+  ],
   "repositoryFolder": "AppID/1567020"
 }
