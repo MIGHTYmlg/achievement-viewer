@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-dispatch",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Index.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames\\Index.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Dispatch/save/Saved/SaveGames/Index.sav",
+      "size": 1402,
+      "sha256": "2F1E6018C10B6A2BDD39CAB80FD04448C9675783C58F37BC430B3CEE85CB7865"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Index_BACKUP.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames\\Index_BACKUP.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Dispatch/save/Saved/SaveGames/Index_BACKUP.sav",
+      "size": 1402,
+      "sha256": "2F1E6018C10B6A2BDD39CAB80FD04448C9675783C58F37BC430B3CEE85CB7865"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveSlot0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames\\SaveSlot0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Dispatch/save/Saved/SaveGames/SaveSlot0.sav",
+      "size": 724654,
+      "sha256": "CF1E680B309DFDE87F7979E6EB4619209276EADDDDD4810F975553380D4696B5"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveSlot0_BACKUP.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames\\SaveSlot0_BACKUP.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Dispatch/save/Saved/SaveGames/SaveSlot0_BACKUP.sav",
+      "size": 724654,
+      "sha256": "CF1E680B309DFDE87F7979E6EB4619209276EADDDDD4810F975553380D4696B5"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/Dispatch"
+}
