@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "4601770",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\save.sav",
+      "sourcePath": "%LOCALAPPDATA%\\RedFlag\\Saved\\SaveGames\\save.sav",
+      "repoPath": "AppID/4601770/save/native-appdata-local/Saved/SaveGames/save.sav",
+      "size": 1928,
+      "sha256": "BC432945E408DE2ED0199269255646A751A6CDF517FE5A970037F2EFD43B8D21"
+    }
+  ],
+  "repositoryFolder": "AppID/4601770"
+}
