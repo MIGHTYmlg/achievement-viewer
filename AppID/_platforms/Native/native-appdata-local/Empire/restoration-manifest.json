@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-empire",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\EmpireSaveGame1.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Empire\\Saved\\SaveGames\\EmpireSaveGame1.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Empire/save/Saved/SaveGames/EmpireSaveGame1.sav",
+      "size": 3388,
+      "sha256": "AD5C3E5E6599C005263F9D1B5E4F16157FEA5A4D13CCEB939EB0D9A672B45A69"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\metrics.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Empire\\Saved\\SaveGames\\metrics.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Empire/save/Saved/SaveGames/metrics.sav",
+      "size": 4240,
+      "sha256": "CD949CFB6B1CBDFB3BAFC221775C4885785C2D4DE8A14F22C6719EE4CF46F31D"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\tempMetrics.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Empire\\Saved\\SaveGames\\tempMetrics.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Empire/save/Saved/SaveGames/tempMetrics.sav",
+      "size": 1510,
+      "sha256": "349847D3918E9C3BD8E414DD5DF01B78CF1702E3FAF42E5128F8BBE15420528E"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/Empire"
+}
