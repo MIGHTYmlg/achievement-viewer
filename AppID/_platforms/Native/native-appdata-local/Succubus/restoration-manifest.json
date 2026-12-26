@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-succubus",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Save_MainHubFirstInteractions.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Succubus\\Saved\\SaveGames\\Save_MainHubFirstInteractions.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Succubus/save/Saved/SaveGames/Save_MainHubFirstInteractions.sav",
+      "size": 1382,
+      "sha256": "242B8E60175B41E1648CF2A41E77E7E01425077AB83841108050402C89A1D185"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Succ_Save_Achievements.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Succubus\\Saved\\SaveGames\\Succ_Save_Achievements.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Succubus/save/Saved/SaveGames/Succ_Save_Achievements.sav",
+      "size": 1764,
+      "sha256": "F4DE0082AC815E0955E5B82B42B778ECA3555AF19CAA556C09594CEA1FD70243"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Succ_Save_Comic.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Succubus\\Saved\\SaveGames\\Succ_Save_Comic.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Succubus/save/Saved/SaveGames/Succ_Save_Comic.sav",
+      "size": 1233,
+      "sha256": "65C6714DBCD50CB136AEAE211FFFFE6BC20567330E57DD0091B6AF5F4FF85BC9"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Succ_Save_Dialog.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Succubus\\Saved\\SaveGames\\Succ_Save_Dialog.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Succubus/save/Saved/SaveGames/Succ_Save_Dialog.sav",
+      "size": 1383,
+      "sha256": "54170E4DEBD2675FC70C83B53238207AF829A10FEF7C021D40DD5E4B7BB7E463"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Succ_Save_GameProgress.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Succubus\\Saved\\SaveGames\\Succ_Save_GameProgress.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Succubus/save/Saved/SaveGames/Succ_Save_GameProgress.sav",
+      "size": 1528,
+      "sha256": "168099B10E97C43FFF7C80AAE1E4141684AC0777DCE98BDDABB2BFBBA0D938BB"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Succ_Save_GameVersioning.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Succubus\\Saved\\SaveGames\\Succ_Save_GameVersioning.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Succubus/save/Saved/SaveGames/Succ_Save_GameVersioning.sav",
+      "size": 1212,
+      "sha256": "623A3CDDF2170ED5DEFB63B8A2737E650C4DAF671AAE1B91BB61394722D3518B"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Succ_Save_MainHubCustomization.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Succubus\\Saved\\SaveGames\\Succ_Save_MainHubCustomization.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Succubus/save/Saved/SaveGames/Succ_Save_MainHubCustomization.sav",
+      "size": 45603,
+      "sha256": "6BCCE6A00406A5214B1E9C2FA22CF55D618D685A5473CCA1A6DF3B91254433E3"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Succ_Save_Models.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Succubus\\Saved\\SaveGames\\Succ_Save_Models.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Succubus/save/Saved/SaveGames/Succ_Save_Models.sav",
+      "size": 1413,
+      "sha256": "3830A887C1BC2DC6C969A579402773C0A392002C579158907DBE10A65E69325B"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Succ_Save_PlayerArmor.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Succubus\\Saved\\SaveGames\\Succ_Save_PlayerArmor.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Succubus/save/Saved/SaveGames/Succ_Save_PlayerArmor.sav",
+      "size": 9837,
+      "sha256": "4AFC52E512370354F9C715E3034459C0376FF2EFFE75437C29FC83779310DA99"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Succ_Save_PlayerCustomization.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Succubus\\Saved\\SaveGames\\Succ_Save_PlayerCustomization.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Succubus/save/Saved/SaveGames/Succ_Save_PlayerCustomization.sav",
+      "size": 37555,
+      "sha256": "BD8B719532893FBC3182C29CD0ECFB0618EDCCE5E638FA62FBE037D70B186507"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Succ_Save_PlayerWeapons.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Succubus\\Saved\\SaveGames\\Succ_Save_PlayerWeapons.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Succubus/save/Saved/SaveGames/Succ_Save_PlayerWeapons.sav",
+      "size": 3046,
+      "sha256": "CD3A4EEA948FDC4EE84CC5F8444429046AA5E58653DB44F04BE41E10626369C6"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Succ_Save_PowersCustomization.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Succubus\\Saved\\SaveGames\\Succ_Save_PowersCustomization.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Succubus/save/Saved/SaveGames/Succ_Save_PowersCustomization.sav",
+      "size": 1172,
+      "sha256": "2230305D08EF9539279DF2F8D8AEA1B6121B9ADAC7ECE5FDD1EE7E4AEF3B571F"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Succ_Save_Quests.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Succubus\\Saved\\SaveGames\\Succ_Save_Quests.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Succubus/save/Saved/SaveGames/Succ_Save_Quests.sav",
+      "size": 1410,
+      "sha256": "E0E84CCB031CFE305ABEFBE5EB673ABAAC6DA06EC1B3F76E128BCD1F750DEB6B"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Succ_Save_Resources.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Succubus\\Saved\\SaveGames\\Succ_Save_Resources.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Succubus/save/Saved/SaveGames/Succ_Save_Resources.sav",
+      "size": 1317,
+      "sha256": "1B2A50A791337335928943BCADA66590317EB951665DDBCBD1BAC9993EFE9BDB"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Succ_Save_Roguelike.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Succubus\\Saved\\SaveGames\\Succ_Save_Roguelike.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Succubus/save/Saved/SaveGames/Succ_Save_Roguelike.sav",
+      "size": 1272,
+      "sha256": "7EC42B1EFE9F796BB370C522719515A8146359CD2F922902887813B939F3E7CB"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Succ_Save_Seduction.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Succubus\\Saved\\SaveGames\\Succ_Save_Seduction.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Succubus/save/Saved/SaveGames/Succ_Save_Seduction.sav",
+      "size": 1162,
+      "sha256": "0898FE4D03FF0DAEC956426B5E4A696870CC5F6FD448562AA620F1AD7085A62D"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Succ_Save_Stats.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Succubus\\Saved\\SaveGames\\Succ_Save_Stats.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Succubus/save/Saved/SaveGames/Succ_Save_Stats.sav",
+      "size": 3437,
+      "sha256": "BB0FC6E5996B48E038AECA1E449E77EDBDC5D649DC9188198989A48AD957017D"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Succ_Save_Tutorial.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Succubus\\Saved\\SaveGames\\Succ_Save_Tutorial.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Succubus/save/Saved/SaveGames/Succ_Save_Tutorial.sav",
+      "size": 1525,
+      "sha256": "6CE43A870CCE5100C5BC6596C3EC43A22A28BF5C46B82125275DBB1620CF0C04"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Succ_Save_WeaponUpgrade.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Succubus\\Saved\\SaveGames\\Succ_Save_WeaponUpgrade.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Succubus/save/Saved/SaveGames/Succ_Save_WeaponUpgrade.sav",
+      "size": 2663,
+      "sha256": "D33A0A4951584796EB7DEE37141598072DB2A2192881F71EAA9C5F6B6C2E0249"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Succ_Save_WorldMapPieces.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Succubus\\Saved\\SaveGames\\Succ_Save_WorldMapPieces.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Succubus/save/Saved/SaveGames/Succ_Save_WorldMapPieces.sav",
+      "size": 1367,
+      "sha256": "3CFB4C9621D9EC654B4863C53E2A87D710A7825418BB012515272980AEECB738"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Succ_Save_Worm.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Succubus\\Saved\\SaveGames\\Succ_Save_Worm.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Succubus/save/Saved/SaveGames/Succ_Save_Worm.sav",
+      "size": 1224,
+      "sha256": "BCC9B25422F9D403A28F8B3B97EE5EABE00A8BC0CA199443823A3C9DB8FE4237"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/Succubus"
+}
