@@ -1,0 +1,358 @@
+{
+  "ACH_ALLYTRAIT_STATBOOST1": {
+    "earned": true,
+    "earned_time": 1784984592
+  },
+  "ACH_ALLYTRAIT_STATBOOST2": {
+    "earned": true,
+    "earned_time": 1784985128
+  },
+  "ACH_ALLYTRAIT_STATBOOST3": {
+    "earned": true,
+    "earned_time": 1784986206
+  },
+  "ACH_ALLYTRAIT_STATBOOST4": {
+    "earned": true,
+    "earned_time": 1785012519
+  },
+  "ACH_ALLYTRAIT_STATBOOST5": {
+    "earned": true,
+    "earned_time": 1785014659
+  },
+  "ACH_ALLYTRAIT_STATBOOST6": {
+    "earned": true,
+    "earned_time": 1785085018
+  },
+  "ACH_ALLYTRAIT_STATBOOST7": {
+    "earned": true,
+    "earned_time": 1785087503
+  },
+  "ACH_ALLYTRAIT_STATBOOST8": {
+    "earned": true,
+    "earned_time": 1785351903
+  },
+  "ACH_AllyTrait_Statboost10": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_AllyTrait_Statboost11": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_AllyTrait_Statboost12": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_AllyTrait_Statboost13": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_AllyTrait_Statboost14": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_AllyTrait_Statboost15": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_AllyTrait_Statboost9": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_DEFEAT_BOSS1": {
+    "earned": true,
+    "earned_time": 1785085749
+  },
+  "ACH_DEFEAT_BOSS2": {
+    "earned": true,
+    "earned_time": 1785086883
+  },
+  "ACH_Defeat_Boss3": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_STATBOOSTT2_BOMBSONHURT": {
+    "earned": true,
+    "earned_time": 1785351780
+  },
+  "ACH_STATBOOSTT2_COINS": {
+    "earned": true,
+    "earned_time": 1785011481
+  },
+  "ACH_STATBOOSTT2_CRITICAL": {
+    "earned": true,
+    "earned_time": 1784985811
+  },
+  "ACH_STATBOOSTT2_HEALING": {
+    "earned": true,
+    "earned_time": 1785015835
+  },
+  "ACH_STATBOOSTT2_HEALONLEVELEND": {
+    "earned": true,
+    "earned_time": 1784986853
+  },
+  "ACH_STATBOOSTT2_HEAVYBLOCKDAMAGE": {
+    "earned": true,
+    "earned_time": 1785013924
+  },
+  "ACH_STATBOOSTT2_MORALEGAIN": {
+    "earned": true,
+    "earned_time": 1785087302
+  },
+  "ACH_STATBOOSTT3_AOEONATTACK": {
+    "earned": true,
+    "earned_time": 1785011919
+  },
+  "ACH_STATBOOSTT3_ARROWSONKILL": {
+    "earned": true,
+    "earned_time": 1785086896
+  },
+  "ACH_STATBOOSTT3_COINS": {
+    "earned": true,
+    "earned_time": 1784986516
+  },
+  "ACH_STATBOOSTT3_CRITICAL": {
+    "earned": true,
+    "earned_time": 1785088338
+  },
+  "ACH_STATBOOSTT3_DASHREGEN": {
+    "earned": true,
+    "earned_time": 1784985064
+  },
+  "ACH_STATBOOSTT3_HEALING": {
+    "earned": true,
+    "earned_time": 1785015829
+  },
+  "ACH_STATBOOSTT3_HEAVYBLOCKDAMAGE": {
+    "earned": true,
+    "earned_time": 1785015579
+  },
+  "ACH_STATBOOSTT3_HEAVYDAMAGE": {
+    "earned": true,
+    "earned_time": 1784987031
+  },
+  "ACH_STATBOOSTT3_LIGHTDAMAGE": {
+    "earned": true,
+    "earned_time": 1785015251
+  },
+  "ACH_STATBOOSTT3_MORALEGAIN": {
+    "earned": true,
+    "earned_time": 1785084338
+  },
+  "ACH_STATBOOST_AOEONALLYKILL": {
+    "earned": true,
+    "earned_time": 1784984298
+  },
+  "ACH_STATBOOST_COINS": {
+    "earned": true,
+    "earned_time": 1784985280
+  },
+  "ACH_STATBOOST_COINSONALLYKILL": {
+    "earned": true,
+    "earned_time": 1785013356
+  },
+  "ACH_STATBOOST_CRITICAL": {
+    "earned": true,
+    "earned_time": 1784985817
+  },
+  "ACH_STATBOOST_DOTAOEONHURT": {
+    "earned": true,
+    "earned_time": 1785087617
+  },
+  "ACH_STATBOOST_HEALING": {
+    "earned": true,
+    "earned_time": 1784985274
+  },
+  "ACH_STATBOOST_HEAVYBLOCKDAMAGE": {
+    "earned": true,
+    "earned_time": 1784986439
+  },
+  "ACH_STATBOOST_MORALEGAIN": {
+    "earned": true,
+    "earned_time": 1784986272
+  },
+  "ACH_STATBOOST_MORALEONLOWHP": {
+    "earned": true,
+    "earned_time": 1784987183
+  },
+  "ACH_STATBOOST_MOREDAMAGEONSTATUSEFFECT": {
+    "earned": true,
+    "earned_time": 1785085291
+  },
+  "ACH_STATBOOST_RESILIENTONHURT": {
+    "earned": true,
+    "earned_time": 1784986293
+  },
+  "ACH_STATBOOST_SPEEDONKILLMANY": {
+    "earned": true,
+    "earned_time": 1784986473
+  },
+  "ACH_STATBOOST_STRONGALLIESONLOWHP": {
+    "earned": true,
+    "earned_time": 1784986287
+  },
+  "ACH_STATBOOST_STRONGFINISHERS": {
+    "earned": true,
+    "earned_time": 1784985265
+  },
+  "ACH_StatboostT2_ArrowsOnAllyCommand": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT2_Autoblock": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT2_BlockRegen": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT2_BlockStaminaCost": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT2_BombsOnPerfectBlock": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT2_CoinsOnFinisher": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT2_CoinsOnKill": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT2_HealChanceOnHurt": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT2_HealOnDragonstone": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT2_InvulnerabiltiyOnAllyCommand": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT2_MoreDamageOnHealthyEnemy": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT2_MoveSpeed": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT2_PerfectBlock": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT2_ReceivedRangeDamage": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT2_StrongAlliesOnLootbox": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT2_Thorns": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT3_AOEOnHurt": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT3_AOEOnKill": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT3_ArrowsOnHit": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT3_Autoblock": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT3_BlockRegen": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT3_BlockStaminaCost": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT3_DoubleLootbox": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT3_EnemiesExplodeOnLowHp": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT3_HealOnLootbox": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT3_MaxBlock": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT3_MoveSpeed": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT3_PerfectBlock": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_StatboostT3_ReceivedRangeDamage": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_Statboost_Autoblock": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_Statboost_AutoblockOnHurt": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_Statboost_BlockRegen": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_Statboost_BlockStaminaCost": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_Statboost_CoinsOnDragonstone": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_Statboost_DamageOnBlock": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_Statboost_MoreDamageOnLowHP": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_Statboost_MoveSpeed": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_Statboost_PerfectBlock": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_Statboost_ReceivedRangeDamage": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_Statboost_ResetCooldownsOnKill": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
