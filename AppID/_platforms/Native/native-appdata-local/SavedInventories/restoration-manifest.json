@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-savedinventories",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "steam_76561198207674664\\EncryptedInventoryData.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Rivals2\\Saved\\SavedInventories\\steam_76561198207674664\\EncryptedInventoryData.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/SavedInventories/save/steam_76561198207674664/EncryptedInventoryData.sav",
+      "size": 32,
+      "sha256": "0901312B16B8F53E69B97F427413A079EA6E47A81D6D126993390A024ACDBCBC"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/SavedInventories"
+}
