@@ -4,6 +4,15 @@
   "achievementFormat": "json",
   "achievementSourcePath": "%LOCALAPPDATA%\\AchievementSync\\metadata\\2569760\\achievements.json",
   "achievementSourceName": "achievements.json",
-  "saves": [],
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\TMSaveGame.sav",
+      "sourcePath": "%LOCALAPPDATA%\\TheMound\\Saved\\SaveGames\\TMSaveGame.sav",
+      "repoPath": "AppID/2569760/save/native-appdata-local/Saved/SaveGames/TMSaveGame.sav",
+      "size": 25783,
+      "sha256": "A8E163799E6B3CFAD83210BB36FBEE6C2484956090234B0CF56BC40D48F84D3D"
+    }
+  ],
   "repositoryFolder": "AppID/2569760"
 }
