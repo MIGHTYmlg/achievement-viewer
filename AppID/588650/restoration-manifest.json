@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "588650",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "Steam appmanifest",
+      "relativePath": "steam_cloud.dat",
+      "sourcePath": "%ProgramFiles(x86)%\\Steam\\steamapps\\common\\Dead Cells\\save\\steam_cloud.dat",
+      "repoPath": "AppID/588650/save/steam_cloud.dat",
+      "size": 1,
+      "sha256": "6B86B273FF34FCE19D6B804EFF5A3F5747ADA4EAA22F1D49C01E52DDB7875B4B"
+    }
+  ],
+  "repositoryFolder": "AppID/588650"
+}
