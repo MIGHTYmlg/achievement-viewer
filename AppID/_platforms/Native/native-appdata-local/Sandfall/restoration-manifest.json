@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-sandfall",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_14_11_17.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_14_11_17.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/Backup/EXPEDITION_0_2025_5_21_14_11_17.sav",
+      "size": 281109,
+      "sha256": "C906E432ACB47FCBB219F53A10278D2A09531D2E58A8EE9D7C7BB06B9A05BE13"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_14_16_46.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_14_16_46.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/Backup/EXPEDITION_0_2025_5_21_14_16_46.sav",
+      "size": 282566,
+      "sha256": "22A21C820E18AB8C1B04DEDCBC3A6318099D8C30D90F097D9100FB692D405F1B"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_14_21_46.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_14_21_46.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/Backup/EXPEDITION_0_2025_5_21_14_21_46.sav",
+      "size": 297052,
+      "sha256": "F5D1C4F17FA4EA7C4ABE7EF8D178F3764B31DBDF3DDCE6DD3D5E859E40A2AA16"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_14_28_35.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_14_28_35.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/Backup/EXPEDITION_0_2025_5_21_14_28_35.sav",
+      "size": 299470,
+      "sha256": "F9818277322661619332EB5ABDEAF1A89FFBEA8EA90DB920C174A7EF9EFE766B"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_14_33_38.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_14_33_38.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/Backup/EXPEDITION_0_2025_5_21_14_33_38.sav",
+      "size": 283658,
+      "sha256": "D10CB15BBA2BA6CC19FAC29A9C8F476FA6EEFD0A9340348FA6B6D72CC1A39C1F"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_14_38_43.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_14_38_43.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/Backup/EXPEDITION_0_2025_5_21_14_38_43.sav",
+      "size": 336075,
+      "sha256": "121722B9088775C182884B5AD1041DA5EF7011935556346E6BF2A7848351680A"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_14_44_25.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_14_44_25.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/Backup/EXPEDITION_0_2025_5_21_14_44_25.sav",
+      "size": 301307,
+      "sha256": "729EB049BA3CEA58C9A1CCE10F8697E69D29C6EB822C58AC0FA634082F2BBCAA"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_14_49_35.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_14_49_35.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/Backup/EXPEDITION_0_2025_5_21_14_49_35.sav",
+      "size": 287232,
+      "sha256": "A5FB1CF2A36C5D1BD709F5EEC2D6101126AFEA6762B2DC20479097DDE63B0E91"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_14_55_0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_14_55_0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/Backup/EXPEDITION_0_2025_5_21_14_55_0.sav",
+      "size": 302107,
+      "sha256": "34CF2DFD72CE2C7F6D80DA972839028240EDE0577BB07B8E784480B692B99E3B"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_14_5_50.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_14_5_50.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/Backup/EXPEDITION_0_2025_5_21_14_5_50.sav",
+      "size": 284357,
+      "sha256": "193F6AB5F957149A4C27284CE3F50BE587F25E582FE5AB0F7F5E260834CBC7F2"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_15_0_40.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_15_0_40.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/Backup/EXPEDITION_0_2025_5_21_15_0_40.sav",
+      "size": 303187,
+      "sha256": "36E05AEA3D73C31FD367C1B0B5FD5D3C755A38CDB0AEDDA896CC7DEA9662CBBC"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_15_14_32.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_15_14_32.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/Backup/EXPEDITION_0_2025_5_21_15_14_32.sav",
+      "size": 306681,
+      "sha256": "24058A05F57BD27719BEC64AD55887DE60AEF127814A22F4ED00720F3D884D04"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_15_40_0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_15_40_0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/Backup/EXPEDITION_0_2025_5_21_15_40_0.sav",
+      "size": 292592,
+      "sha256": "2411941CB2594967CFEC9A875A3AF50EA8B4C2B10E4678C65E3A9E42C90F8345"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_15_9_19.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_15_9_19.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/Backup/EXPEDITION_0_2025_5_21_15_9_19.sav",
+      "size": 306514,
+      "sha256": "1DCD42C85BF6325AAE8F5BCC3BF030A85FAD04802B07F91884416C70AAFF68EE"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_16_12_35.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_16_12_35.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/Backup/EXPEDITION_0_2025_5_21_16_12_35.sav",
+      "size": 293291,
+      "sha256": "D4905E17ADDD4D01CB61D686AFB03DCDBEB69611940CC1A40D65667852A8931C"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_16_18_56.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_16_18_56.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/Backup/EXPEDITION_0_2025_5_21_16_18_56.sav",
+      "size": 338613,
+      "sha256": "31E464E25CDF3C515E48302C4D870583BA054F166AA1D0DF96AE04B4F6A0C07E"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_16_24_20.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_16_24_20.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/Backup/EXPEDITION_0_2025_5_21_16_24_20.sav",
+      "size": 310440,
+      "sha256": "A1836F0FA2B72698DEBBE1EC09B861568B7E04F43AEA9D359DBF408F0D520377"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_16_29_39.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_16_29_39.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/Backup/EXPEDITION_0_2025_5_21_16_29_39.sav",
+      "size": 300811,
+      "sha256": "CA0020FEB481D96BCF6750D930C8EF683FE09BB2C6D86F804E77AB82E5F545F6"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_16_35_7.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_16_35_7.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/Backup/EXPEDITION_0_2025_5_21_16_35_7.sav",
+      "size": 305871,
+      "sha256": "F5D613D57CC16D599B9DFD14FBB99E956FF4D6A97DA3C2263C328144E236080F"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_16_42_40.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\Backup\\EXPEDITION_0_2025_5_21_16_42_40.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/Backup/EXPEDITION_0_2025_5_21_16_42_40.sav",
+      "size": 164426,
+      "sha256": "94C7D4F98734AD76562380BFEAFA29C19C8A7A41F2F6B6768044011E22F11551"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\Backup\\SavesContainer.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\Backup\\SavesContainer.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/Backup/SavesContainer.sav",
+      "size": 13922,
+      "sha256": "292E7ACB39154F8ADCA2F8BFBF9D7688BCD2D719F6615882696E4953676A7D27"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\EXPEDITION_0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\EXPEDITION_0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/EXPEDITION_0.sav",
+      "size": 164926,
+      "sha256": "6B2E48DB243AE8ACB82CB320CBA627C8FD2D3E638D39096BD349EA010AD631BD"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\PlatformSaveData.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\PlatformSaveData.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/PlatformSaveData.sav",
+      "size": 1883,
+      "sha256": "E2626809D01660EE6B55F7BDD8A06849C96B5EC4F202F1B3C91CC628D0BB2906"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561197960271872\\SavesContainer.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561197960271872\\SavesContainer.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561197960271872/SavesContainer.sav",
+      "size": 13922,
+      "sha256": "292E7ACB39154F8ADCA2F8BFBF9D7688BCD2D719F6615882696E4953676A7D27"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561198207674664\\Backup\\EXPEDITION_0_2025_11_3_15_17_27.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561198207674664\\Backup\\EXPEDITION_0_2025_11_3_15_17_27.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561198207674664/Backup/EXPEDITION_0_2025_11_3_15_17_27.sav",
+      "size": 58320,
+      "sha256": "5167A0924FFAB18EC8501CA299F8F5DB8ACA09D05D2BF108F3828DFD87FB8656"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561198207674664\\Backup\\SavesContainer.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561198207674664\\Backup\\SavesContainer.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561198207674664/Backup/SavesContainer.sav",
+      "size": 12799,
+      "sha256": "93D27FE09760FBE8F072699BBD3C17980A792227070098FA5CEE9562A7A41BBD"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561198207674664\\EXPEDITION_0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561198207674664\\EXPEDITION_0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561198207674664/EXPEDITION_0.sav",
+      "size": 58752,
+      "sha256": "E5061565A8E6096B981E1E662695DC0EAEEB43A8C207E623A3EF748CF8F6971A"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561198207674664\\PlatformSaveData.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561198207674664\\PlatformSaveData.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561198207674664/PlatformSaveData.sav",
+      "size": 1883,
+      "sha256": "CACCF45AC39265897DCBCF757B3711DC6AF0F96387759D43D6A58B793C0D6CCF"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\76561198207674664\\SavesContainer.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Sandfall\\Saved\\SaveGames\\76561198207674664\\SavesContainer.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Sandfall/save/Saved/SaveGames/76561198207674664/SavesContainer.sav",
+      "size": 12799,
+      "sha256": "93D27FE09760FBE8F072699BBD3C17980A792227070098FA5CEE9562A7A41BBD"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/Sandfall"
+}
