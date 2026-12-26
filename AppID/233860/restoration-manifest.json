@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "233860",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "save\\autosave1\\quick.save",
+      "sourcePath": "%LOCALAPPDATA%\\kenshi\\save\\autosave1\\quick.save",
+      "repoPath": "AppID/233860/save/native-appdata-local/save/autosave1/quick.save",
+      "size": 2270064,
+      "sha256": "BC857E90D3558284A777BE8F5513B26BF5FC8A0A6B708B841D4CF8441F4E3A72"
+    }
+  ],
+  "repositoryFolder": "AppID/233860"
+}
