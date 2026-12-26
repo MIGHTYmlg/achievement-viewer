@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "appId": "218620",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "saves\\76561198207674664\\save098.sav",
+      "sourcePath": "%LOCALAPPDATA%\\PAYDAY 2\\saves\\76561198207674664\\save098.sav",
+      "repoPath": "AppID/218620/save/native-appdata-local/saves/76561198207674664/save098.sav",
+      "size": 324493,
+      "sha256": "234BD029F0DA09E543C9B06EAF6B053D152F1235A1509223D113AA7D38349EB6"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "saves\\76561198207674664\\vr_save098.sav",
+      "sourcePath": "%LOCALAPPDATA%\\PAYDAY 2\\saves\\76561198207674664\\vr_save098.sav",
+      "repoPath": "AppID/218620/save/native-appdata-local/saves/76561198207674664/vr_save098.sav",
+      "size": 324493,
+      "sha256": "234BD029F0DA09E543C9B06EAF6B053D152F1235A1509223D113AA7D38349EB6"
+    }
+  ],
+  "repositoryFolder": "AppID/218620"
+}
