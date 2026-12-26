@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "appId": "2019760",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\KeyBinds.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Necrophosis\\Saved\\SaveGames\\KeyBinds.sav",
+      "repoPath": "AppID/2019760/save/native-appdata-local/Saved/SaveGames/KeyBinds.sav",
+      "size": 1565,
+      "sha256": "D1E9AC45CA675926F035EE0EA645C48DC2418714E0482C7F2D54F9DB3254CD7B"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\PlayerChapters.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Necrophosis\\Saved\\SaveGames\\PlayerChapters.sav",
+      "repoPath": "AppID/2019760/save/native-appdata-local/Saved/SaveGames/PlayerChapters.sav",
+      "size": 1905,
+      "sha256": "50622DFCCBE01BE0D969FDF96DC41245130C2A68A69FCB10A92552A3830ED49C"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\PlayerProgress.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Necrophosis\\Saved\\SaveGames\\PlayerProgress.sav",
+      "repoPath": "AppID/2019760/save/native-appdata-local/Saved/SaveGames/PlayerProgress.sav",
+      "size": 3289,
+      "sha256": "7F0CA83460B6DC7456AF163EA617CE0C1D12AB1D9F3B05E11076B0F091B7047F"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\PlayerSA.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Necrophosis\\Saved\\SaveGames\\PlayerSA.sav",
+      "repoPath": "AppID/2019760/save/native-appdata-local/Saved/SaveGames/PlayerSA.sav",
+      "size": 2299,
+      "sha256": "52AA9D0DC51D4CAA79F9DE6226D20045F7424B6A09EB0085198484B7BA6A7BBA"
+    }
+  ],
+  "repositoryFolder": "AppID/2019760"
+}
