@@ -4,6 +4,15 @@
   "achievementFormat": "json",
   "achievementSourcePath": "%LOCALAPPDATA%\\AchievementSync\\metadata\\4108000\\achievements.json",
   "achievementSourceName": "achievements.json",
-  "saves": [],
+  "saves": [
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "machine_party_customization.save",
+      "sourcePath": "%APPDATA%\\Godot\\app_userdata\\Machine Party\\machine_party_customization.save",
+      "repoPath": "AppID/4108000/save/native-appdata-roaming/machine_party_customization.save",
+      "size": 106,
+      "sha256": "AA9B88927B965B28475657B9DFCDEC36B575E5736E91D1590BB277E604A79F74"
+    }
+  ],
   "repositoryFolder": "AppID/4108000"
 }
