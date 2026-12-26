@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-roaming-eldenring",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "76561197960267366\\ER0000.co2",
+      "sourcePath": "%APPDATA%\\EldenRing\\76561197960267366\\ER0000.co2",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/EldenRing/save/76561197960267366/ER0000.co2",
+      "size": 28967888,
+      "sha256": "445517EC88771E9481019F1FD34DD71C42E8F1991B25DB83C4878797BE0BB437"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "76561197960267366\\ER0000.co2.bak",
+      "sourcePath": "%APPDATA%\\EldenRing\\76561197960267366\\ER0000.co2.bak",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/EldenRing/save/76561197960267366/ER0000.co2.bak",
+      "size": 28967888,
+      "sha256": "445517EC88771E9481019F1FD34DD71C42E8F1991B25DB83C4878797BE0BB437"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "76561197960267366\\ER0000.sl2",
+      "sourcePath": "%APPDATA%\\EldenRing\\76561197960267366\\ER0000.sl2",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/EldenRing/save/76561197960267366/ER0000.sl2",
+      "size": 28967888,
+      "sha256": "BDC98CB48EF5530579270A270E4131AC7CC9C912798D1008E68BCFA991C60683"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "76561197960267366\\ER0000.sl2.bak",
+      "sourcePath": "%APPDATA%\\EldenRing\\76561197960267366\\ER0000.sl2.bak",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/EldenRing/save/76561197960267366/ER0000.sl2.bak",
+      "size": 28967888,
+      "sha256": "BDC98CB48EF5530579270A270E4131AC7CC9C912798D1008E68BCFA991C60683"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "76561199023125438\\ER0000.co2",
+      "sourcePath": "%APPDATA%\\EldenRing\\76561199023125438\\ER0000.co2",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/EldenRing/save/76561199023125438/ER0000.co2",
+      "size": 28967888,
+      "sha256": "9CCA4A7277E0F70672A2F99496E77544957D13EDF536F1B06E55C35D8E205435"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "76561199023125438\\ER0000.co2.bak",
+      "sourcePath": "%APPDATA%\\EldenRing\\76561199023125438\\ER0000.co2.bak",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/EldenRing/save/76561199023125438/ER0000.co2.bak",
+      "size": 28967888,
+      "sha256": "9CCA4A7277E0F70672A2F99496E77544957D13EDF536F1B06E55C35D8E205435"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-roaming/EldenRing"
+}
