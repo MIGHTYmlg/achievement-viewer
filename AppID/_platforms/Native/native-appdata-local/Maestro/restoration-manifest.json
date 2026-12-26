@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-maestro",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\MaestroSave.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Maestro\\Saved\\SaveGames\\MaestroSave.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Maestro/save/Saved/SaveGames/MaestroSave.sav",
+      "size": 10447,
+      "sha256": "9D5A24C9BE143BA1F3278B910BD99A1FA091E52A6C4ECA22CB4C5C6CD3446F08"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/Maestro"
+}
