@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "appId": "383980",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "Steam appmanifest",
+      "relativePath": "audiogroup1.dat",
+      "sourcePath": "%ProgramFiles(x86)%\\Steam\\steamapps\\common\\Rivals of Aether\\audiogroup1.dat",
+      "repoPath": "AppID/383980/save/audiogroup1.dat",
+      "size": 210076,
+      "sha256": "01ECAD2DDD4F232F4C0F3F88955196196EDD36537D7EA7C5AAFF6A30BFA720DE"
+    },
+    {
+      "rootKey": "Steam appmanifest",
+      "relativePath": "audiogroup4.dat",
+      "sourcePath": "%ProgramFiles(x86)%\\Steam\\steamapps\\common\\Rivals of Aether\\audiogroup4.dat",
+      "repoPath": "AppID/383980/save/audiogroup4.dat",
+      "size": 16229780,
+      "sha256": "07A41BBF84462CA1EB578D1E1DBF6CACBBE8F2A687FB8BB36837281B73682DE2"
+    }
+  ],
+  "repositoryFolder": "AppID/383980"
+}
