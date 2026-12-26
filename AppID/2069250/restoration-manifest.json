@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "appId": "2069250",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Profile.sav",
+      "sourcePath": "%LOCALAPPDATA%\\HighOnLife2\\Saved\\SaveGames\\Profile.sav",
+      "repoPath": "AppID/2069250/save/native-appdata-local/Saved/SaveGames/Profile.sav",
+      "size": 12565,
+      "sha256": "9A51312E618B03BCBDC2971596A766ED89E0B603361CC137B667EBE37B2439FC"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Slot0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\HighOnLife2\\Saved\\SaveGames\\Slot0.sav",
+      "repoPath": "AppID/2069250/save/native-appdata-local/Saved/SaveGames/Slot0.sav",
+      "size": 1014156,
+      "sha256": "DFDDFBB1561BEC02CE4C632521F149AF7E0F5FD86037B9E21698B023716CFD75"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Slot0_Swap.sav",
+      "sourcePath": "%LOCALAPPDATA%\\HighOnLife2\\Saved\\SaveGames\\Slot0_Swap.sav",
+      "repoPath": "AppID/2069250/save/native-appdata-local/Saved/SaveGames/Slot0_Swap.sav",
+      "size": 1014156,
+      "sha256": "4B918DE421AD9547524759CFD3A5BB5038DC5EB89DDDB1E235473915B0EC85C9"
+    }
+  ],
+  "repositoryFolder": "AppID/2069250"
+}
