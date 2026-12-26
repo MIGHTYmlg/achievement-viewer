@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "appId": "2622380",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "76561198207674664\\NR0000.co2",
+      "sourcePath": "%APPDATA%\\Nightreign\\76561198207674664\\NR0000.co2",
+      "repoPath": "AppID/2622380/save/native-appdata-roaming/76561198207674664/NR0000.co2",
+      "size": 19531312,
+      "sha256": "5F2645DF50A9E8F934B9F1CA9FBE6B4624C3C8F24C07520036E316D27176A975"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "76561198207674664\\NR0000.co2.bak",
+      "sourcePath": "%APPDATA%\\Nightreign\\76561198207674664\\NR0000.co2.bak",
+      "repoPath": "AppID/2622380/save/native-appdata-roaming/76561198207674664/NR0000.co2.bak",
+      "size": 19531312,
+      "sha256": "5F2645DF50A9E8F934B9F1CA9FBE6B4624C3C8F24C07520036E316D27176A975"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "76561198207674664\\NR0000.sl2",
+      "sourcePath": "%APPDATA%\\Nightreign\\76561198207674664\\NR0000.sl2",
+      "repoPath": "AppID/2622380/save/native-appdata-roaming/76561198207674664/NR0000.sl2",
+      "size": 19531312,
+      "sha256": "C3C3C1219D4DAD88C761365F0F35760499DDC63EB9B8F8F8EFE7BBF2B04BA130"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "76561198207674664\\NR0000.sl2.bak",
+      "sourcePath": "%APPDATA%\\Nightreign\\76561198207674664\\NR0000.sl2.bak",
+      "repoPath": "AppID/2622380/save/native-appdata-roaming/76561198207674664/NR0000.sl2.bak",
+      "size": 19531312,
+      "sha256": "C3C3C1219D4DAD88C761365F0F35760499DDC63EB9B8F8F8EFE7BBF2B04BA130"
+    }
+  ],
+  "repositoryFolder": "AppID/2622380"
+}
