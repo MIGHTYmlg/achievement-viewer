@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-playtimemultiplayer",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Playtime_LoadingScreens.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Playtime_Multiplayer\\Saved\\SaveGames\\Playtime_LoadingScreens.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Playtime_Multiplayer/save/Saved/SaveGames/Playtime_LoadingScreens.sav",
+      "size": 5,
+      "sha256": "B4D55A1B105C9219C74304A197D7D8413225B7A4463275687A067696E4D62EFA"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Playtime_Migration.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Playtime_Multiplayer\\Saved\\SaveGames\\Playtime_Migration.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Playtime_Multiplayer/save/Saved/SaveGames/Playtime_Migration.sav",
+      "size": 1,
+      "sha256": "084FED08B978AF4D7D196A7446A86B58009E636B611DB16211B65A9AADFF29C5"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Playtime_SoundPackSaveGame.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Playtime_Multiplayer\\Saved\\SaveGames\\Playtime_SoundPackSaveGame.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Playtime_Multiplayer/save/Saved/SaveGames/Playtime_SoundPackSaveGame.sav",
+      "size": 20,
+      "sha256": "14C64EDB4AA8C911A7C9472841D316F47D6B8B78C90FDBA5F762A6AB1F564633"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\customization.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Playtime_Multiplayer\\Saved\\SaveGames\\customization.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Playtime_Multiplayer/save/Saved/SaveGames/customization.sav",
+      "size": 2220,
+      "sha256": "489D64499AA28D450B7DD2EAB6139C22CA8C4DACBC2C84CFD149485EB3B04314"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\tapes.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Playtime_Multiplayer\\Saved\\SaveGames\\tapes.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Playtime_Multiplayer/save/Saved/SaveGames/tapes.sav",
+      "size": 1408,
+      "sha256": "76B311CA42961DA67E579D232C1D1D04D055626B587810E94B068B22F322DF3D"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\tooltips.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Playtime_Multiplayer\\Saved\\SaveGames\\tooltips.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Playtime_Multiplayer/save/Saved/SaveGames/tooltips.sav",
+      "size": 1386,
+      "sha256": "0ADB380AF610257CA77B94796878E1FDB43C97B3543FC475B84AFE0E24A695A4"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/Playtime_Multiplayer"
+}
