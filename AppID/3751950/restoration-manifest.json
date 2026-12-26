@@ -4,6 +4,63 @@
   "achievementFormat": "json",
   "achievementSourcePath": "%LOCALAPPDATA%\\AchievementSync\\metadata\\3751950\\achievements.json",
   "achievementSourceName": "achievements.json",
-  "saves": [],
+  "saves": [
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "66088\\ACBlackFlag[AutoSave01].save",
+      "sourcePath": "%APPDATA%\\Goldberg UplayEmu Saves\\66088\\ACBlackFlag[AutoSave01].save",
+      "repoPath": "AppID/3751950/save/native-appdata-roaming/66088/ACBlackFlag[AutoSave01].save",
+      "size": 588922,
+      "sha256": "49B8D6B7AC43E151CC3B1354260DBDE6738A7592DE5AC5EB6814DBAA32DE5976"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "66088\\ACBlackFlag[AutoSave02].save",
+      "sourcePath": "%APPDATA%\\Goldberg UplayEmu Saves\\66088\\ACBlackFlag[AutoSave02].save",
+      "repoPath": "AppID/3751950/save/native-appdata-roaming/66088/ACBlackFlag[AutoSave02].save",
+      "size": 587798,
+      "sha256": "FED89418F20BBBFA686D7F15AF34A419883D1049C90B19D1ABF1722AEEEAF2F2"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "66088\\ACBlackFlag[AutoSave03].save",
+      "sourcePath": "%APPDATA%\\Goldberg UplayEmu Saves\\66088\\ACBlackFlag[AutoSave03].save",
+      "repoPath": "AppID/3751950/save/native-appdata-roaming/66088/ACBlackFlag[AutoSave03].save",
+      "size": 588087,
+      "sha256": "46941FE338786F0AE609D90E24720B5679CE9CEFF2C6655F8176DFE53B345C4E"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "66088\\ACBlackFlag[AutoSave04].save",
+      "sourcePath": "%APPDATA%\\Goldberg UplayEmu Saves\\66088\\ACBlackFlag[AutoSave04].save",
+      "repoPath": "AppID/3751950/save/native-appdata-roaming/66088/ACBlackFlag[AutoSave04].save",
+      "size": 589417,
+      "sha256": "FC90BD81DB0DE6A71F0CD17412CF2EC167A82EC8A7D1FDAAE76681EC83E3EDFF"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "66088\\ACBlackFlag[AutoSave05].save",
+      "sourcePath": "%APPDATA%\\Goldberg UplayEmu Saves\\66088\\ACBlackFlag[AutoSave05].save",
+      "repoPath": "AppID/3751950/save/native-appdata-roaming/66088/ACBlackFlag[AutoSave05].save",
+      "size": 587973,
+      "sha256": "051AA71E8E460F3BAEDFDCBF8696DB65E01C3B936CCD18A613B7E21B33022A07"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "66088\\ACBlackFlag[ManualSave01].save",
+      "sourcePath": "%APPDATA%\\Goldberg UplayEmu Saves\\66088\\ACBlackFlag[ManualSave01].save",
+      "repoPath": "AppID/3751950/save/native-appdata-roaming/66088/ACBlackFlag[ManualSave01].save",
+      "size": 463571,
+      "sha256": "929FF47037C64D955CD28EB2B92C1294C0A4E451280794D98D1F91D2DFFB3887"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "66088\\ACBlackFlag[Options].save",
+      "sourcePath": "%APPDATA%\\Goldberg UplayEmu Saves\\66088\\ACBlackFlag[Options].save",
+      "repoPath": "AppID/3751950/save/native-appdata-roaming/66088/ACBlackFlag[Options].save",
+      "size": 11888,
+      "sha256": "E57C6D4FA48AE169F415EE01E6E8380F927318ECBB691A07C8E23CE2DBC8B6BE"
+    }
+  ],
   "repositoryFolder": "AppID/3751950"
 }
