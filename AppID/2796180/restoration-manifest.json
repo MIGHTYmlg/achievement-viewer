@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "2796180",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SBSaveData.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SilentBreath\\Saved\\SaveGames\\SBSaveData.sav",
+      "repoPath": "AppID/2796180/save/native-appdata-local/Saved/SaveGames/SBSaveData.sav",
+      "size": 1657,
+      "sha256": "F7D5A74F562A806B500D622BB5EF0CE0B863E7F585E5EB4294897FBB7964D655"
+    }
+  ],
+  "repositoryFolder": "AppID/2796180"
+}
