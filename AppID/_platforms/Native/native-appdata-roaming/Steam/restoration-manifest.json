@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-roaming-steam",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "76561197960285355\\SaveData001.sav",
+      "sourcePath": "%APPDATA%\\SEGA\\P3R\\Steam\\76561197960285355\\SaveData001.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/Steam/save/76561197960285355/SaveData001.sav",
+      "size": 769758,
+      "sha256": "77BB0AFF4B2BDF41DB3A558F00921D37F0EE6C0BF1EF3B7F9D0551F329B70B6D"
+    },
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "76561199798841138\\SaveData001.sav",
+      "sourcePath": "%APPDATA%\\SEGA\\P3R\\Steam\\76561199798841138\\SaveData001.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/Steam/save/76561199798841138/SaveData001.sav",
+      "size": 766818,
+      "sha256": "DA0EC9BF398298CFE568F7EBEE2C3F69C274DA37307607D92209634F2F5CF497"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-roaming/Steam"
+}
