@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-zombutcher",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\DaySave.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Zombutcher\\Saved\\SaveGames\\DaySave.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Zombutcher/save/Saved/SaveGames/DaySave.sav",
+      "size": 167803,
+      "sha256": "FCA344E3908B94CC4426A520BC8F26D6BB81E2F7CF9A8DBB14D476F67239B211"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\ManualSave_0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Zombutcher\\Saved\\SaveGames\\ManualSave_0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Zombutcher/save/Saved/SaveGames/ManualSave_0.sav",
+      "size": 191868,
+      "sha256": "94AC9D837283777620DDF17D455CF55F96F3139640248245B7F78D8E0B421A75"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\ManualSave_4.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Zombutcher\\Saved\\SaveGames\\ManualSave_4.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Zombutcher/save/Saved/SaveGames/ManualSave_4.sav",
+      "size": 83147,
+      "sha256": "CA36F76DDC63BF64B228004CC390A06BB21D81C2A238E7D999A14214C5B0B196"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/Zombutcher"
+}
