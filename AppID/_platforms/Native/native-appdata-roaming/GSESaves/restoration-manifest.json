@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-roaming-gsesaves",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "2161700\\SaveData001.sav",
+      "sourcePath": "%APPDATA%\\GSE Saves\\2161700\\SaveData001.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/GSESaves/save/2161700/SaveData001.sav",
+      "size": 766818,
+      "sha256": "DA0EC9BF398298CFE568F7EBEE2C3F69C274DA37307607D92209634F2F5CF497"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-roaming/GSESaves"
+}
