@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "553850",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "saves\\a54cb0a6e8052460_testament_new.sav",
+      "sourcePath": "%APPDATA%\\Arrowhead\\Helldivers2\\saves\\a54cb0a6e8052460_testament_new.sav",
+      "repoPath": "AppID/553850/save/native-appdata-roaming/saves/a54cb0a6e8052460_testament_new.sav",
+      "size": 3842,
+      "sha256": "53EF8E99913916453D5DD43689BDCFE11D2AD6A389354ADF847DC512911DF5B8"
+    }
+  ],
+  "repositoryFolder": "AppID/553850"
+}
