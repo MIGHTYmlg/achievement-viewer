@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "appId": "1526900",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\GameOptions.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SapphireSafari\\Saved\\SaveGames\\GameOptions.sav",
+      "repoPath": "AppID/1526900/save/native-appdata-local/Saved/SaveGames/GameOptions.sav",
+      "size": 1873,
+      "sha256": "95A61F695D68ABAAD574D30EBE608FFB658C82627BE0C72640047E2E41C3E06F"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Sapphire.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SapphireSafari\\Saved\\SaveGames\\Sapphire.sav",
+      "repoPath": "AppID/1526900/save/native-appdata-local/Saved/SaveGames/Sapphire.sav",
+      "size": 201870,
+      "sha256": "8C49FC1739F91BC0FCCB8F378338F98C8DECCAD80334F90CC5AACCE87AEB72CA"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Sapphire_PhotoData.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SapphireSafari\\Saved\\SaveGames\\Sapphire_PhotoData.sav",
+      "repoPath": "AppID/1526900/save/native-appdata-local/Saved/SaveGames/Sapphire_PhotoData.sav",
+      "size": 274478,
+      "sha256": "C443B8F28A2417816D79276AD6CB14A4FBC1547D59D86C84F866BD042713E954"
+    }
+  ],
+  "repositoryFolder": "AppID/1526900"
+}
