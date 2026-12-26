@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-chameleon",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\cLeon_Default_0002aa9478de4fac898256b7b8ce91e3.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Chameleon\\Saved\\SaveGames\\cLeon_Default_0002aa9478de4fac898256b7b8ce91e3.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Chameleon/save/Saved/SaveGames/cLeon_Default_0002aa9478de4fac898256b7b8ce91e3.sav",
+      "size": 2292,
+      "sha256": "AEBF95FEE3CB600F63E0F8A1DBE66540ADF517FD4EED53C2ADFDBCA9B1258EB9"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/Chameleon"
+}
