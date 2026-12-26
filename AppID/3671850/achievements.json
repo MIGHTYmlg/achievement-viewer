@@ -1,0 +1,42 @@
+{
+  "Burn_Out": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Collect_Keys": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Credits": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Defeat_Boss": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Die_Enemy": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Find_Body": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Reach_Capacity": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Sign_Contract": {
+    "earned": true,
+    "earned_time": 1797510057
+  },
+  "Speedrun": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Try_Escape": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
