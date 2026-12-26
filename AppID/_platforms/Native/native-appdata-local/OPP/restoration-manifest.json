@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-opp",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Profile-76561198207674664.sav",
+      "sourcePath": "%LOCALAPPDATA%\\OPP\\Saved\\SaveGames\\Profile-76561198207674664.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/OPP/save/Saved/SaveGames/Profile-76561198207674664.sav",
+      "size": 276563,
+      "sha256": "6A297E1A54297247748FA1D7C9EDE877BD43F0C4DFD484F112650A4DDD09AB54"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\Profile-MIGHTY.sav",
+      "sourcePath": "%LOCALAPPDATA%\\OPP\\Saved\\SaveGames\\Profile-MIGHTY.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/OPP/save/Saved/SaveGames/Profile-MIGHTY.sav",
+      "size": 1681,
+      "sha256": "881382AB34B0FDE140E4CA0445C46415BDEE7A1A759776CB9F34A52601BD1A1B"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/OPP"
+}
