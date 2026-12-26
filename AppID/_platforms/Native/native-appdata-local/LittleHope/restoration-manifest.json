@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-littlehope",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\MPSaveSlot0001x8051076a08da.sav",
+      "sourcePath": "%LOCALAPPDATA%\\LittleHope\\Saved\\SaveGames\\MPSaveSlot0001x8051076a08da.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LittleHope/save/Saved/SaveGames/MPSaveSlot0001x8051076a08da.sav",
+      "size": 3157740,
+      "sha256": "9D624E65BB7B6FF7F1B980BDDE9CD1743B66A0EE8FD2F922C59C8D9FEEEB0293"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\OptionPCOnly.sav",
+      "sourcePath": "%LOCALAPPDATA%\\LittleHope\\Saved\\SaveGames\\OptionPCOnly.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/LittleHope/save/Saved/SaveGames/OptionPCOnly.sav",
+      "size": 16191,
+      "sha256": "D33FA81A4D6B2D83B3420601259CB2A3F4CE9A7D3EB928F989EE022AE1B902F1"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/LittleHope"
+}
