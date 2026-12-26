@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-highmoon",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\11000010ebf2928\\PlayerStateSave.sav",
+      "sourcePath": "%LOCALAPPDATA%\\HighMoon\\Saved\\SaveGames\\11000010ebf2928\\PlayerStateSave.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/HighMoon/save/Saved/SaveGames/11000010ebf2928/PlayerStateSave.sav",
+      "size": 87538,
+      "sha256": "3E97CA2C5698872FF45A5D8F0ECE9ABA1124F1E5F25A5ECB6C43298683BDB951"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\11000010ebf2928\\SystemData.sav",
+      "sourcePath": "%LOCALAPPDATA%\\HighMoon\\Saved\\SaveGames\\11000010ebf2928\\SystemData.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/HighMoon/save/Saved/SaveGames/11000010ebf2928/SystemData.sav",
+      "size": 1773,
+      "sha256": "0DF1FABFE08D5A8A319BAFE2EAB034117CC9D5D786524BCCA41AE0C08BBF1D1F"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/HighMoon"
+}
