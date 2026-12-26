@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-steam",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "SaveGames\\AnalyticsData.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Stalker2\\Saved\\Steam\\SaveGames\\AnalyticsData.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Steam/save/SaveGames/AnalyticsData.sav",
+      "size": 52,
+      "sha256": "7566CCB247F011680963F49F71F28AD58723D41159924C5D4563A5A2F4718630"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "SaveGames\\Backups\\CampaignsSave_2025.02.15-13.47.16.470.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Stalker2\\Saved\\Steam\\SaveGames\\Backups\\CampaignsSave_2025.02.15-13.47.16.470.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Steam/save/SaveGames/Backups/CampaignsSave_2025.02.15-13.47.16.470.sav",
+      "size": 1869,
+      "sha256": "8A954852CDC560E0E7458B83E56F18844F70F1DBD45EE6F4D405F1165DAA8FF2"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "SaveGames\\CampaignsSave.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Stalker2\\Saved\\Steam\\SaveGames\\CampaignsSave.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Steam/save/SaveGames/CampaignsSave.sav",
+      "size": 1869,
+      "sha256": "8A954852CDC560E0E7458B83E56F18844F70F1DBD45EE6F4D405F1165DAA8FF2"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "SaveGames\\Data\\1A06E441480EC28BD0D6059F871BE108.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Stalker2\\Saved\\Steam\\SaveGames\\Data\\1A06E441480EC28BD0D6059F871BE108.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Steam/save/SaveGames/Data/1A06E441480EC28BD0D6059F871BE108.sav",
+      "size": 3974931,
+      "sha256": "F4FE00764A4AB1E37EFA795F47A8AA04F002B71FA8595E4F44E204CF7164A833"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "SaveGames\\Data\\1A8E54EC4C17E74AF91B8695953CF65B.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Stalker2\\Saved\\Steam\\SaveGames\\Data\\1A8E54EC4C17E74AF91B8695953CF65B.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Steam/save/SaveGames/Data/1A8E54EC4C17E74AF91B8695953CF65B.sav",
+      "size": 3974165,
+      "sha256": "0E0A8A33FFCA4A20D88001A17E17DE6559C4996E7CB55F1AF8C784762F6DC5AC"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "SaveGames\\Data\\20591206417DEE83512E8693F338F4A0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Stalker2\\Saved\\Steam\\SaveGames\\Data\\20591206417DEE83512E8693F338F4A0.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Steam/save/SaveGames/Data/20591206417DEE83512E8693F338F4A0.sav",
+      "size": 3974650,
+      "sha256": "C5A7AD37CCA4E9433BF158D4499AC45AA1CF39E69E09D74A1FC25D2D8C2F39BD"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "SaveGames\\Data\\20D8B9D84206C8413FF39C8AF7AFA8FA.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Stalker2\\Saved\\Steam\\SaveGames\\Data\\20D8B9D84206C8413FF39C8AF7AFA8FA.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Steam/save/SaveGames/Data/20D8B9D84206C8413FF39C8AF7AFA8FA.sav",
+      "size": 3978605,
+      "sha256": "0C04D36421FA08D64BE1A49D844DEFB54F50427D3C3EAA76D4182496D0AB6E4F"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "SaveGames\\Data\\49C1B8154E50E1B527DB9FB52703E1FF.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Stalker2\\Saved\\Steam\\SaveGames\\Data\\49C1B8154E50E1B527DB9FB52703E1FF.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Steam/save/SaveGames/Data/49C1B8154E50E1B527DB9FB52703E1FF.sav",
+      "size": 3978161,
+      "sha256": "A0A6CCFB75AEF6EB4BC6DA0C50ED9F0862262C6C71DB86F82A98D4F4A0DAC166"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "SaveGames\\Data\\75A4E601490EE3BC4363269864490E22.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Stalker2\\Saved\\Steam\\SaveGames\\Data\\75A4E601490EE3BC4363269864490E22.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Steam/save/SaveGames/Data/75A4E601490EE3BC4363269864490E22.sav",
+      "size": 3977906,
+      "sha256": "775D502E5910CE75896B5D3F6D3A8FDF4CC35E337F71DD8266EEACA34C2E4875"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "SaveGames\\Data\\9CED39EF4D75CDE89916CCBE1D087548.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Stalker2\\Saved\\Steam\\SaveGames\\Data\\9CED39EF4D75CDE89916CCBE1D087548.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Steam/save/SaveGames/Data/9CED39EF4D75CDE89916CCBE1D087548.sav",
+      "size": 3975509,
+      "sha256": "2785964FECF809D26E84C9745BEAE9DC600062FD22AF5750E0F3024AF8F0AF9D"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "SaveGames\\Data\\D23E4A6E4DCEB4A9AD04C59257876DD2.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Stalker2\\Saved\\Steam\\SaveGames\\Data\\D23E4A6E4DCEB4A9AD04C59257876DD2.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Steam/save/SaveGames/Data/D23E4A6E4DCEB4A9AD04C59257876DD2.sav",
+      "size": 3963888,
+      "sha256": "17166560CC4019618ABC64D8F3EFA990C7336750AEB5EBB37FE84EB46DB17DF6"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "SaveGames\\Data\\E347BE324AC2C2F41CCF8E852A050B10.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Stalker2\\Saved\\Steam\\SaveGames\\Data\\E347BE324AC2C2F41CCF8E852A050B10.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Steam/save/SaveGames/Data/E347BE324AC2C2F41CCF8E852A050B10.sav",
+      "size": 3968376,
+      "sha256": "28F7D50D8C60D58F247BCC13F1C14686F35C096816A18632DF2570CC3BE57D2C"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\CrimsonSavedLotteryData.sav",
+      "sourcePath": "%LOCALAPPDATA%\\FragPunk\\Steam\\Saved\\SaveGames\\CrimsonSavedLotteryData.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Steam/save/Saved/SaveGames/CrimsonSavedLotteryData.sav",
+      "size": 1568,
+      "sha256": "3EA2D27D7D7967933F312BEB2392A47B782E50D69F313786EF19C340DD63F9DB"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SavedAccount.sav",
+      "sourcePath": "%LOCALAPPDATA%\\FragPunk\\Steam\\Saved\\SaveGames\\SavedAccount.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Steam/save/Saved/SaveGames/SavedAccount.sav",
+      "size": 1456,
+      "sha256": "91CEFD03584AB39ECD4D4BA8903BD655279A12FA7D4223EA497B2DD45C5DAC53"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SavedBattlePass.sav",
+      "sourcePath": "%LOCALAPPDATA%\\FragPunk\\Steam\\Saved\\SaveGames\\SavedBattlePass.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Steam/save/Saved/SaveGames/SavedBattlePass.sav",
+      "size": 1360,
+      "sha256": "B82CE6362FE9DAF7B639ADECD01ADB9817BE0C11DF12948FE683249855340ED3"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SavedCommonData.sav",
+      "sourcePath": "%LOCALAPPDATA%\\FragPunk\\Steam\\Saved\\SaveGames\\SavedCommonData.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Steam/save/Saved/SaveGames/SavedCommonData.sav",
+      "size": 1440,
+      "sha256": "673394D73709D8A2CEA9C81EA0BF65912C06C3B7C2ADAF903486CA41E9A17E8F"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SavedHallDisplayData.sav",
+      "sourcePath": "%LOCALAPPDATA%\\FragPunk\\Steam\\Saved\\SaveGames\\SavedHallDisplayData.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Steam/save/Saved/SaveGames/SavedHallDisplayData.sav",
+      "size": 1376,
+      "sha256": "144EB39F1B5003F6E57DBD4E121C2B2C57459EB3AA22D263DBC81162ABA21773"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SavedHomePageData.sav",
+      "sourcePath": "%LOCALAPPDATA%\\FragPunk\\Steam\\Saved\\SaveGames\\SavedHomePageData.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Steam/save/Saved/SaveGames/SavedHomePageData.sav",
+      "size": 1408,
+      "sha256": "03EA6B0A5439DE5F7D6AADA997B897F187804BC64C12B93734E6F2FD5814D7A3"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/Steam"
+}
