@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-shfbonuscontent",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\SaveSlot_System.sav",
+      "sourcePath": "%LOCALAPPDATA%\\SHf_BonusContent\\Saved\\SaveGames\\SaveSlot_System.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/SHf_BonusContent/save/Saved/SaveGames/SaveSlot_System.sav",
+      "size": 1633,
+      "sha256": "3509D40D688188C8CFB17E6B1EA9BBD48D7E3D24A4100B4C8BCA1ADB708C7F89"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/SHf_BonusContent"
+}
