@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-tat",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\TAT_ETS.sav",
+      "sourcePath": "%LOCALAPPDATA%\\TAT\\Saved\\SaveGames\\TAT_ETS.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/TAT/save/Saved/SaveGames/TAT_ETS.sav",
+      "size": 24751,
+      "sha256": "7D788F4D0443879C23C716B97C6703E5270F74C5EA25A0B6520E0DD7B182C5AD"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/TAT"
+}
