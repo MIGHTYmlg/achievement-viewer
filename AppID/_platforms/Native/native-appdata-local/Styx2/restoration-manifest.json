@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-local-styx2",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\AutoSave_00.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Styx2\\Saved\\SaveGames\\AutoSave_00.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Styx2/save/Saved/SaveGames/AutoSave_00.sav",
+      "size": 536284,
+      "sha256": "C909543FF915BA94730ED038D36A55D009A222C8005FDFE271F45633E23840B5"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\AutoSave_01.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Styx2\\Saved\\SaveGames\\AutoSave_01.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Styx2/save/Saved/SaveGames/AutoSave_01.sav",
+      "size": 795091,
+      "sha256": "1CC9239C7B921960128E036FCD50635823DAE1027643F2EFF00BCF006653F094"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\CoopGame_00.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Styx2\\Saved\\SaveGames\\CoopGame_00.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Styx2/save/Saved/SaveGames/CoopGame_00.sav",
+      "size": 90096,
+      "sha256": "D5ADB1F2BAD2D8C12F3BDAF9D92F48C1BC55E483616A603A538453811A538DB7"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\CoopGame_01.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Styx2\\Saved\\SaveGames\\CoopGame_01.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Styx2/save/Saved/SaveGames/CoopGame_01.sav",
+      "size": 90217,
+      "sha256": "5173716EB6AB711DC591FDF7A241A5A74AF35D93E664CA6850E6E7D9FFD50F63"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\CoopGame_02.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Styx2\\Saved\\SaveGames\\CoopGame_02.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Styx2/save/Saved/SaveGames/CoopGame_02.sav",
+      "size": 90218,
+      "sha256": "A4A10E68465C05A07BF59948480E1365DB10686FD0CCC177CB1A3EA6BBBFAF3C"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\PersistentUser.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Styx2\\Saved\\SaveGames\\PersistentUser.sav",
+      "repoPath": "AppID/_platforms/Native/native-appdata-local/Styx2/save/Saved/SaveGames/PersistentUser.sav",
+      "size": 3306,
+      "sha256": "A4ACC22801ABDA51D78D77CB157A1A48D1C665660D4066AAF9A4B6325F16FF4F"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-local/Styx2"
+}
