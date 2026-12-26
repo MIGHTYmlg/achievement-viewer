@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "native-roaming-reloadedmodloaderii",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "ProfileOptimization\\Launcher-startup.profile",
+      "sourcePath": "%APPDATA%\\Reloaded-Mod-Loader-II\\ProfileOptimization\\Launcher-startup.profile",
+      "repoPath": "AppID/_platforms/Native/native-appdata-roaming/Reloaded-Mod-Loader-II/save/ProfileOptimization/Launcher-startup.profile",
+      "size": 197192,
+      "sha256": "D433683D8CF6CA277981022407D3C2E9614039E7A9403AB44289285424560D90"
+    }
+  ],
+  "repositoryFolder": "AppID/_platforms/Native/native-appdata-roaming/Reloaded-Mod-Loader-II"
+}
