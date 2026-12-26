@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "4731620",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-roaming",
+      "relativePath": "save_game.sav",
+      "sourcePath": "%APPDATA%\\Godot\\app_userdata\\Fortune Mill\\save_game.sav",
+      "repoPath": "AppID/4731620/save/native-appdata-roaming/save_game.sav",
+      "size": 6933,
+      "sha256": "9E0A151CD227EFAC8C74E4A6DEE8A2E0390EBAD32DBA85CE324C3C89FD7F3DBA"
+    }
+  ],
+  "repositoryFolder": "AppID/4731620"
+}
