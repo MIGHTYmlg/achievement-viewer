@@ -4,6 +4,23 @@
   "achievementFormat": "json",
   "achievementSourcePath": "%LOCALAPPDATA%\\AchievementSync\\metadata\\1281590\\achievements.json",
   "achievementSourceName": "achievements.json",
-  "saves": [],
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\MPSaveSlot0001x8051076a08da.sav",
+      "sourcePath": "%LOCALAPPDATA%\\HouseOfAshes\\Saved\\SaveGames\\MPSaveSlot0001x8051076a08da.sav",
+      "repoPath": "AppID/1281590/save/native-appdata-local/Saved/SaveGames/MPSaveSlot0001x8051076a08da.sav",
+      "size": 2606176,
+      "sha256": "CD1C53558DB040FB3EAB75189C332E58E1464CC766B70E23DF16F7C1F111C7CE"
+    },
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\OptionPCOnly.sav",
+      "sourcePath": "%LOCALAPPDATA%\\HouseOfAshes\\Saved\\SaveGames\\OptionPCOnly.sav",
+      "repoPath": "AppID/1281590/save/native-appdata-local/Saved/SaveGames/OptionPCOnly.sav",
+      "size": 21930,
+      "sha256": "2A8E32BF61B4D327F980A55E0BCF178F289931D9404D888222034B0130ECA2A1"
+    }
+  ],
   "repositoryFolder": "AppID/1281590"
 }
