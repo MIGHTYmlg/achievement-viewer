@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appId": "845070",
+  "achievementFormat": "json",
+  "achievementSourcePath": null,
+  "achievementSourceName": null,
+  "saves": [
+    {
+      "rootKey": "native-appdata-local",
+      "relativePath": "Saved\\SaveGames\\GameSave_Slot0.sav",
+      "sourcePath": "%LOCALAPPDATA%\\Dontnod\\76561200060458640\\LIS2\\CaptainSpirit\\Saved\\SaveGames\\GameSave_Slot0.sav",
+      "repoPath": "AppID/845070/save/native-appdata-local/Saved/SaveGames/GameSave_Slot0.sav",
+      "size": 384342,
+      "sha256": "857657A6C5E8D9499DA6F0255866FA527D1B5DA2961C949581FBDCD59ED65A4F"
+    }
+  ],
+  "repositoryFolder": "AppID/845070"
+}
